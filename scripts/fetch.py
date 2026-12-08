@@ -10,6 +10,12 @@
 
 실행: python3 scripts/fetch.py            # 캐시 사용
       REFRESH=1 python3 scripts/fetch.py  # 전부 다시 받기
+
+복원력: 제품별 수집은 일시적 오류(타임아웃, 429/5xx)에 최대 3회 재시도하고,
+실패한 제품이 소수면(전체의 5% 이하) 그 제품만 건너뛰고 계속 진행한다.
+normalize.py는 원문 파일이 없는 제품을 건너뛰고, check_site.py는 제품 수
+> 400만 검사하므로 스냅샷은 유효하다. 실패한 제품은 다음 갱신 때 다시 받는다.
+실패가 5%를 넘으면 전체 소스에 문제가 있는 것으로 보고 종료 코드 1로 멈춘다.
 """
 import html
 import json
@@ -28,6 +34,13 @@ EOF_RAW = os.path.join(RAW, "endoflife")
 FEED_RAW = os.path.join(RAW, "feeds")
 UA = "DeprecateWatch/1.0 (EOL tracker; +https://deprecatewatch.pages.dev)"
 REFRESH = os.environ.get("REFRESH") == "1"
+
+# 제품별 재시도·허용 정책 (2026-12-08: ldap-account-manager 1건 타임아웃으로
+# 전체 워크플로가 멈춘 일을 계기로 추가)
+MAX_ATTEMPTS = 3
+RETRY_BACKOFF = (5, 15)  # 시도 사이 대기 시간(초)
+REQUEST_TIMEOUT = 30  # 시도당 타임아웃(초). 정상 응답은 1초 이내
+MAX_FAILED_FRACTION = 0.05  # 이 비율을 넘는 제품이 실패하면 전체 실패로 처리
 
 EOF_API = "https://endoflife.date/api"
 GCP_FEED = "https://docs.cloud.google.com/feeds/gcp-release-notes.xml"
@@ -65,8 +78,8 @@ def get(url, timeout=90):
         return r.status, r.read()
 
 
-def get_json(url):
-    _, body = get(url)
+def get_json(url, timeout=90):
+    _, body = get(url, timeout=timeout)
     return json.loads(body.decode("utf-8"))
 
 
@@ -91,18 +104,35 @@ def fetch_file(url, path, label):
         return f"{label}: {type(e).__name__} {e}"
 
 
+def is_transient(exc):
+    """재시도할 가치가 있는 일시적 오류인지 판단한다."""
+    if isinstance(exc, TimeoutError):
+        return True
+    if isinstance(exc, urllib.error.HTTPError):
+        return exc.code in (408, 429) or exc.code >= 500
+    if isinstance(exc, urllib.error.URLError):
+        return True
+    return False
+
+
 def fetch_endoflife_product(slug):
     path = os.path.join(EOF_RAW, slug + ".json")
     if os.path.exists(path) and not REFRESH:
         return slug, "cached"
-    try:
-        cycles = get_json(f"{EOF_API}/{slug}.json")
-        if not isinstance(cycles, list):
-            return slug, "bad-payload"
-        write(path, json.dumps(cycles, ensure_ascii=False))
-        return slug, "ok"
-    except Exception as e:  # noqa: BLE001
-        return slug, f"{type(e).__name__}"
+    last_error = None
+    for attempt in range(MAX_ATTEMPTS):
+        try:
+            cycles = get_json(f"{EOF_API}/{slug}.json", timeout=REQUEST_TIMEOUT)
+            if not isinstance(cycles, list):
+                return slug, "bad-payload"
+            write(path, json.dumps(cycles, ensure_ascii=False))
+            return slug, "ok"
+        except Exception as e:  # noqa: BLE001
+            last_error = e
+            if not is_transient(e) or attempt == MAX_ATTEMPTS - 1:
+                break
+            time.sleep(RETRY_BACKOFF[attempt] if attempt < len(RETRY_BACKOFF) else RETRY_BACKOFF[-1])
+    return slug, type(last_error).__name__
 
 
 def main():
@@ -136,7 +166,11 @@ def main():
         log.append(fetch_file(f"https://github.com/{repo}/releases.atom", os.path.join(FEED_RAW, name), f"github {repo}"))
 
     print("\n".join(log))
-    if failed:
+    # 실패한 제품이 소수면 전체 갱신을 멈추지 않는다. normalize.py는 원문 파일이
+    # 없는 제품을 건너뛰고, check_site.py는 제품 수 > 400만 검사하므로
+    # 스냅샷은 유효하다. 실패한 제품은 다음 갱신 때 다시 받는다.
+    max_tolerated = max(5, int(len(slugs) * MAX_FAILED_FRACTION))
+    if len(failed) > max_tolerated:
         sys.exit(1)
 
 
