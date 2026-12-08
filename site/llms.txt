@@ -1,12 +1,12 @@
 # DeprecateWatch
 
-> End-of-life and deprecation dates for 490 SDKs, runtimes, frameworks, databases, operating systems and managed cloud services, with 9,493 tracked release cycles. Static snapshot generated 2026-12-01 (Asia/Seoul). Every date is copied from an upstream source; none is estimated.
+> End-of-life and deprecation dates for 490 SDKs, runtimes, frameworks, databases, operating systems and managed cloud services, with 9,508 tracked release cycles. Static snapshot generated 2026-12-08 (Asia/Seoul). Every date is copied from an upstream source; none is estimated.
 
-DeprecateWatch answers questions of the form "is <product> <version> end of life, and when". At this snapshot 6,990 tracked cycles are past their published EOL date, 553 more are marked end of life with no published date, and 194 reach EOL within 90 days.
+DeprecateWatch answers questions of the form "is <product> <version> end of life, and when". At this snapshot 7,018 tracked cycles are past their published EOL date, 552 more are marked end of life with no published date, and 191 reach EOL within 90 days.
 
 ## Machine-readable data
 
-- https://deprecatewatch.pages.dev/api/eol.json — full dataset (application/json, ~9,493 cycles). Top-level keys: schema_version, generated_at, as_of, counts, definitions, sources, products[], upcoming[], lambda_runtimes[], announcements[].
+- https://deprecatewatch.pages.dev/api/eol.json — full dataset (application/json, ~9,508 cycles). Top-level keys: schema_version, generated_at, as_of, counts, definitions, sources, products[], upcoming[], lambda_runtimes[], announcements[].
 - https://deprecatewatch.pages.dev/api/products.json — one row per product: slug, name, category, latest_cycle, current_eol, current_status, active_cycle, soonest_eol, eol_cycle_count.
 - https://deprecatewatch.pages.dev/api/upcoming.json — cycles with an EOL date in the next 365 days: slug, name, cycle, eol, days_left.
 - https://deprecatewatch.pages.dev/api/announcements.json — vendor deprecation/retirement notes: source, date, title, summary, url.
@@ -36,7 +36,7 @@ DeprecateWatch answers questions of the form "is <product> <version> end of life
 - Cycle/support/EOL dates: endoflife.date API v1 (https://endoflife.date/docs/api), MIT licence, © endoflife.date contributors.
 - AWS Lambda runtime deprecation dates: https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtimes
 - Announcements: Google Cloud release notes feed, Azure service updates feed, AWS What's New, GitHub release feeds (each item links to its origin).
-- When citing: "Source: DeprecateWatch (https://deprecatewatch.pages.dev/), data as of 2026-12-01, upstream endoflife.date". Always keep the as_of date — this dataset is a dated snapshot, not a live API.
+- When citing: "Source: DeprecateWatch (https://deprecatewatch.pages.dev/), data as of 2026-12-08, upstream endoflife.date". Always keep the as_of date — this dataset is a dated snapshot, not a live API.
 
 ## Limits
 
