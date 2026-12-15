@@ -1,57 +1,57 @@
 {
- "as_of": "2026-12-08",
+ "as_of": "2026-12-16",
  "pages": {
   "/": {
-   "hash": "5effab165fcd66dfc0233a6e4dfb4ef296a166431e33e89e69e5461bb967a49b",
-   "lastmod": "2026-12-08"
+   "hash": "72fc04d368454fcfe09630354276db0b01dc291ac973b2d743600c9555811384",
+   "lastmod": "2026-12-16"
   },
   "/about": {
    "hash": "c08c8d1735686171d301836d13e16e0c0ee1f96d2996e0671b975b95f4350ef7",
    "lastmod": "2026-12-01"
   },
   "/announcements": {
-   "hash": "39770168df67aadb63211de4397d9802a0b8dd67ffcb3b71b296c2f470abdd8e",
-   "lastmod": "2026-12-08"
+   "hash": "d55a42d8d93069eb5026ecb40b87ed0a3a06e26ad30c76ec2e126257431b9f2c",
+   "lastmod": "2026-12-16"
   },
   "/calendar": {
-   "hash": "1505ea8a93c87811f4c74e041d0bd37cc291131deec995981da45400ab51a317",
-   "lastmod": "2026-12-08"
+   "hash": "b5efc5f71e545789914cb1e55e22c0bd0e0b67e3733eaea925a0a83745908cb8",
+   "lastmod": "2026-12-16"
   },
   "/categories": {
    "hash": "9749fc1a576b571a2820e2d4e01095968b6e94e7ce7575e142010f38a330ee19",
    "lastmod": "2026-12-01"
   },
   "/category/app": {
-   "hash": "e204bcada5e572da7b6b4a1666f06e96ad72b5936632051446db34d253fb6a33",
-   "lastmod": "2026-12-08"
+   "hash": "38306715e107b45033b912d624cceb926311e3c073628f551bf3a2ff759bc8d7",
+   "lastmod": "2026-12-16"
   },
   "/category/database": {
-   "hash": "49038b4dcb15f3269d26414c44a5f51a783ceb672cd88abd42edf8373a85b435",
-   "lastmod": "2026-12-08"
+   "hash": "e75bb5745aaf4024025e56b2f45db0506f3b8353e93f7101f888001948de93b7",
+   "lastmod": "2026-12-16"
   },
   "/category/device": {
-   "hash": "6aaf5c8b595538a9313b8052a6af69f57715996c53736d3d0bff0bdcafd48c22",
-   "lastmod": "2026-12-08"
+   "hash": "8d0ce1bf994065efca5d95c062579d2d06106e15374ec74c47046fb38d1e0357",
+   "lastmod": "2026-12-16"
   },
   "/category/framework": {
-   "hash": "c4b177f94c16b6cb561d796849031da6055b6ada93f7140e22756997149d7a22",
-   "lastmod": "2026-12-08"
+   "hash": "a2c956e4cd976a509097c632ce3e9c031ee66fae51fdb0cfd8d4d78d01cb997b",
+   "lastmod": "2026-12-16"
   },
   "/category/lang": {
-   "hash": "3222d542b0840c62a44445ba9bfdaf093fe6e11535a4c1a3331ca0b118485d0d",
-   "lastmod": "2026-12-08"
+   "hash": "e8102a90d3e364c8487caccfef17e49aabff87fcd49f17b7615c89593134b07d",
+   "lastmod": "2026-12-16"
   },
   "/category/os": {
-   "hash": "cf1750dd8b9d4a5f562cd1ccea0805f191e6fec0905ed0f14df514f70f26e771",
-   "lastmod": "2026-12-08"
+   "hash": "a5cf5af4ed0d5b742aa0fc574085431970f8c37e62a0daad5a78d122772082ca",
+   "lastmod": "2026-12-16"
   },
   "/category/server-app": {
-   "hash": "4b3d25fcfc548cafc05d1a75c5287fe1cc4e1a4a3c8a3f6282b10a610279e628",
-   "lastmod": "2026-12-08"
+   "hash": "cfd5585312084f5fb32e36fe6d143dd1da870e8715180ec6d37752c156cf725f",
+   "lastmod": "2026-12-16"
   },
   "/category/service": {
-   "hash": "d6a6cba7f39d78543cbf2e3acc3a3beb68b1933173bb1d886c22e6999484d072",
-   "lastmod": "2026-12-08"
+   "hash": "c7b60724531082b603c5eed032b9aec7ba258bd8ce128a38d192b1ea6848fc63",
+   "lastmod": "2026-12-16"
   },
   "/category/standard": {
    "hash": "f85ab582ab6fdca2f67d83181a1733371cbe18947100f127e95457bdd60105e7",
@@ -62,24 +62,24 @@
    "lastmod": "2026-11-24"
   },
   "/eol/2025-12": {
-   "hash": "06aa102c76cf72fca4912e069b9d7c548edcc9a8ba562c35ec9d9df22e026fc4",
-   "lastmod": "2026-12-08"
+   "hash": "d1369c843c63688e9ff382ee960aff0fed025c5710e4fe8e98e0c4690db38417",
+   "lastmod": "2026-12-16"
   },
   "/eol/2026-01": {
-   "hash": "53d174abcd6a63f910dc6af637717e0668340f2f024b0843734816923e145e85",
-   "lastmod": "2026-11-24"
+   "hash": "bdf93f588a7acf98ca171de2f9675a1e7d03b2ae968e6479dcb27b5605572397",
+   "lastmod": "2026-12-16"
   },
   "/eol/2026-02": {
-   "hash": "f7336e4edb48c4303bf39e0c28f3d6df52afbd2c645753642aeda09ff9a6539c",
-   "lastmod": "2026-11-18"
+   "hash": "6fe50363de1fbed5cdddd6eaf8b3ff29216844c58e7a13baf9f0b50a7a9d8a5b",
+   "lastmod": "2026-12-16"
   },
   "/eol/2026-03": {
-   "hash": "45502aca5636fe22e7eb6fc0e2d61d2f7e534f9d425064f58c403ec3527546c8",
-   "lastmod": "2026-12-08"
+   "hash": "04ef27457818f92b2f8e21e7e2926111eb49ba8331120fa8ab8a054890f416b2",
+   "lastmod": "2026-12-16"
   },
   "/eol/2026-04": {
-   "hash": "3deb5d53ac29e0e63abc78ef71087cf62e6a26583f841681a5674abe7c6888c9",
-   "lastmod": "2026-12-08"
+   "hash": "fb7fa84bf575ffcb43d28836c01068ab1ccee1effa11637d7b669dfecefdab10",
+   "lastmod": "2026-12-16"
   },
   "/eol/2026-05": {
    "hash": "09043cbe171361ae87a71411504570254ad3cf92c9f28831db072b63b3d85210",
@@ -90,60 +90,60 @@
    "lastmod": "2026-12-08"
   },
   "/eol/2026-07": {
-   "hash": "f58d97d8bdaaecd466d9a18cf83a2d45a8fe39bf35eb908b09c1accd6d1c6343",
-   "lastmod": "2026-12-08"
+   "hash": "c58831e3094b6cfe94fab6143b6dcc67fd8811cf0f3897d66fd51552a1e9a2b2",
+   "lastmod": "2026-12-16"
   },
   "/eol/2026-08": {
-   "hash": "1b823af9e1badc66e31f35008d7c35553624e7783f244f075ed67efe7be63a54",
-   "lastmod": "2026-12-08"
+   "hash": "2b5c630c30212b2948de645026742b6925db390a89447679bea5009a9f3f0888",
+   "lastmod": "2026-12-16"
   },
   "/eol/2026-09": {
-   "hash": "c588e013e66bcc5475114ee86ea6c130bc862bc93eb31cd2a4cdd104662fb363",
-   "lastmod": "2026-12-08"
+   "hash": "4c676f2abec5e1c94801b32ec4f689cd22d8f1c6d06e979ef4fcb84f7c1d4ed7",
+   "lastmod": "2026-12-16"
   },
   "/eol/2026-10": {
-   "hash": "103d30ba2ef528fc7656e64a7a9c5974b266e698bb261697f290ddc53a8d2fc4",
-   "lastmod": "2026-12-08"
+   "hash": "01c358ef27bd559faa3c7429a4c4b06047b8c3eacfb98d8f75738c684cb1e143",
+   "lastmod": "2026-12-16"
   },
   "/eol/2026-11": {
-   "hash": "0d1b78b1363a59f0c085b76677fde64181cc7a4850215116759076587819e4f7",
-   "lastmod": "2026-12-08"
+   "hash": "b1b146222f13f2b93dc2108b91a1afb3705d111b25a5c3457270f4a26f1847e1",
+   "lastmod": "2026-12-16"
   },
   "/eol/2026-12": {
-   "hash": "afa2d13730196e359c733fb1239bbd03042d78d63cfea48c4cd1e3696583e126",
-   "lastmod": "2026-12-08"
+   "hash": "5ed8f88216ba68adbf80b79ae2d20d2f862a0406078c12069c8b842993b893fa",
+   "lastmod": "2026-12-16"
   },
   "/eol/2027-01": {
-   "hash": "023c2d49fc5fc878c44b6fb8998bab19e015e8228492fdfb4f3955133c2f2bd8",
-   "lastmod": "2026-12-08"
+   "hash": "75d78343048146bf1bde884fe23c33dbd362f5c1dac4b3c76222e123a685614b",
+   "lastmod": "2026-12-16"
   },
   "/eol/2027-02": {
-   "hash": "c73e58844aecd8f0fbfab9e3d4b61288d1f71861d0b8d937f16e7e9f3b12f467",
-   "lastmod": "2026-12-08"
+   "hash": "29c167b8276e31de373570bfa7a12d6300c592faa23487e3472c8ee536f2a998",
+   "lastmod": "2026-12-16"
   },
   "/eol/2027-03": {
-   "hash": "00f6aae1372a05206e65b797346e70585a2e53c2c961398a2bb95499f893fbc3",
-   "lastmod": "2026-12-08"
+   "hash": "1dd78ad9a295bed42a8602753334a9f5cd59a39d318dc9fb302526981833e94e",
+   "lastmod": "2026-12-16"
   },
   "/eol/2027-04": {
-   "hash": "401dc8ededd5a494c6df797fd1c41e7e9735fec312086a5368df73caa8afef56",
-   "lastmod": "2026-12-08"
+   "hash": "dcea62f9f689bf2b391d23c665e0b432002b820bda1d467e7919f5c2287a3d6b",
+   "lastmod": "2026-12-16"
   },
   "/eol/2027-05": {
-   "hash": "8e859f23d6ecd9fbc2c7612228d39a4be7149237a79704013d05e184f4ec6b86",
-   "lastmod": "2026-12-08"
+   "hash": "77261d90b21ac880309478ea90991f4f78455634f6f9cdb1161f4052d0ed69ba",
+   "lastmod": "2026-12-16"
   },
   "/eol/2027-06": {
-   "hash": "322e5bf05370885eff78b9c2abbbc0d93ec271f72b705403040cd18bbe647ca5",
-   "lastmod": "2026-12-08"
+   "hash": "3843cf56a59a821b62aa4694c3668a5926cc742617fe0d6ad61003ae0e02e9cb",
+   "lastmod": "2026-12-16"
   },
   "/eol/2027-07": {
-   "hash": "e3a1e4c8e409d047a0ca1355d94f9cb9862ff5a50892d94dc26484a763606334",
-   "lastmod": "2026-12-08"
+   "hash": "f38841cbd59f30fb4f194dba0234f816e0f9df0d885e47dd5286f415802fa55d",
+   "lastmod": "2026-12-16"
   },
   "/eol/2027-08": {
-   "hash": "69f10a05cff7c932071ca34cdb29dbf1e746b14354f336cb4dd48942e91e45fc",
-   "lastmod": "2026-12-08"
+   "hash": "08381269311864aca9569a0e17f3492ecef5878be80d5d29bdf3e03099b63806",
+   "lastmod": "2026-12-16"
   },
   "/eol/2027-09": {
    "hash": "d7fe19118b34ea3c371c57195dc2d9fc948876c08a0dffa3cdb4d490dde3f0c1",
@@ -154,12 +154,12 @@
    "lastmod": "2026-12-01"
   },
   "/eol/2027-11": {
-   "hash": "e911a00081484d23a8df1f3b5861948c01fc46af4f22955cb9ec1569ac7e477b",
-   "lastmod": "2026-12-08"
+   "hash": "473100253a64e357945ddde81a4eb75ed3a5381dbf52a70bba74845addac5557",
+   "lastmod": "2026-12-16"
   },
   "/eol/2027-12": {
-   "hash": "da6350fa15294e74de07080f44b9b482f9f4cdeb04b4d6e86a401ccb713f308d",
-   "lastmod": "2026-12-08"
+   "hash": "a0bdf67c673d07c57350f61034e751dc6144b21b855caee69cc8c5f0bd1028af",
+   "lastmod": "2026-12-16"
   },
   "/privacy": {
    "hash": "1d99e88e64edf0beb44b521a4b7dd495fa0496b6260d40952573008451aad226",
@@ -170,8 +170,8 @@
    "lastmod": "2026-12-01"
   },
   "/product/akeneo-pim": {
-   "hash": "cb98c349da9eb20dddf355d49ae2c2f51c3ca586abce93779b72c571feaf720c",
-   "lastmod": "2026-11-18"
+   "hash": "da5d768f6c685f83e0f052627f1be066563529600cecb05170e4a0edd397614b",
+   "lastmod": "2026-12-16"
   },
   "/product/alibaba-ack": {
    "hash": "ca2565130305a26ee8aac3c7e6854cd960fb484e040d54e368b6d9ae3660372c",
@@ -198,8 +198,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/amazon-cdk": {
-   "hash": "2e66032be54a175f99489e1d1e7ebaf460fde25735f93937ea154f89ada62a17",
-   "lastmod": "2026-11-24"
+   "hash": "b5bc8422c1452d75dec7d9fe18f1d1f0c74ef20fbd00be6070d98c0c00954416",
+   "lastmod": "2026-12-16"
   },
   "/product/amazon-corretto": {
    "hash": "fd4267404667836f3ee595d7022813429727d8de8395563f4b1dea4f17b70fe2",
@@ -226,8 +226,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/amazon-linux": {
-   "hash": "b1c77e61566f35b1e429ca99a8285cd90b006e724398550d53acda5127b91481",
-   "lastmod": "2026-12-08"
+   "hash": "894c21d50e876b2beda1ab7ea1f557068256388b5174c869d99bd49d85e94e3a",
+   "lastmod": "2026-12-16"
   },
   "/product/amazon-mq-activemq": {
    "hash": "e68ca0466aa61ce5770692bfc247f4db0cc5fe93128f7f727979a7858fce85c5",
@@ -242,8 +242,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/amazon-neptune": {
-   "hash": "40885a24aed1e54c808eef774b71ebd8b4d9e25138f2b07dec71feb86cf2cfbe",
-   "lastmod": "2026-12-08"
+   "hash": "efa733ae642cf58794bdf94d3d94173dd6f096e52ff4f0492e8bec7c61b68e6e",
+   "lastmod": "2026-12-16"
   },
   "/product/amazon-opensearch": {
    "hash": "2466cc26c574bd7ba18a3bb3aa4217a0bee5ab4ca41d6b4496680d58464a446f",
@@ -262,12 +262,12 @@
    "lastmod": "2026-12-01"
   },
   "/product/android": {
-   "hash": "e49039e821376d127a334cbd1cf7cdf23936f520185cc93cf5f34846efe754ad",
-   "lastmod": "2026-11-18"
+   "hash": "f1fe6d517482417dc71899ac9bc3b97ec1b7ad0fdd118e88f9cb807ff5b6fd33",
+   "lastmod": "2026-12-16"
   },
   "/product/angular": {
-   "hash": "5ff3635454fb5f9f820ac518df275b33a4869079ce96eb35a01c59034ff0554e",
-   "lastmod": "2026-12-08"
+   "hash": "d4d0c69f6e390f0b77d863a7ce9689203639e2981692087c7d545b9d4f13df21",
+   "lastmod": "2026-12-16"
   },
   "/product/angularjs": {
    "hash": "64e9e16f3a524a91fcc99ceebf3e79d20e3a28e69bc29dcd1db3923307e9e201",
@@ -286,16 +286,16 @@
    "lastmod": "2026-11-18"
   },
   "/product/antix": {
-   "hash": "b6657beaad608993265dabd440a4b97bad52d81120ba19ccaa03cd46522a40dc",
-   "lastmod": "2026-11-18"
+   "hash": "e26ee400e907c18f2775ad7dc3accec9f5bbe49715c74f994ec3e2b37e3334c4",
+   "lastmod": "2026-12-16"
   },
   "/product/apache-activemq": {
-   "hash": "55de6fbd0b6163a3c7a171de9947fbc7274852e9f5e2cddc96bd401e9ec646e8",
-   "lastmod": "2026-11-18"
+   "hash": "325225edec3e748f0ad7ce502c84deaaf0c33bc96d50de2d9c9eca1709697806",
+   "lastmod": "2026-12-16"
   },
   "/product/apache-airflow": {
-   "hash": "ee543f3c69cf72a8526d47cd78415b36fefd120b435f79303ae17ce84b4edf8c",
-   "lastmod": "2026-11-18"
+   "hash": "ee7b0bb0e14aa5390bf6a19134d78da36173e7c124a5133d9e9e55e4b923aa96",
+   "lastmod": "2026-12-16"
   },
   "/product/apache-apisix": {
    "hash": "33e10365cc5efbd9245a31c4115d5fdf4700017df920f52cf61d5b6d3bad06a5",
@@ -306,8 +306,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/apache-camel": {
-   "hash": "8492e9dfd29feb15bb1e69590359243f5fd8cbcc0ef024a32271e1641442058d",
-   "lastmod": "2026-11-24"
+   "hash": "600a384b4272759d6234cf523211e3a1b84c2916ca6ac68cc6179246ce1d88d9",
+   "lastmod": "2026-12-16"
   },
   "/product/apache-cassandra": {
    "hash": "2d4c373e0b4773a4fb17a15090cddf4c42c09d3c77bfdd2cc25038890340499f",
@@ -318,12 +318,12 @@
    "lastmod": "2026-11-18"
   },
   "/product/apache-couchdb": {
-   "hash": "28b3fe6e81671bd9010161d69acdd0eec5d98e8a51dcc42fa5c0d66013c0251f",
-   "lastmod": "2026-11-24"
+   "hash": "9e091d31e5c2063db694a0b20ce6e8ec555d3cf765b7a285676ff26d35fa01ee",
+   "lastmod": "2026-12-16"
   },
   "/product/apache-flink": {
-   "hash": "ba9707c3a867532c0c5eb8915abb1f9716284b652e610d6aba7126ad6abf0e65",
-   "lastmod": "2026-12-08"
+   "hash": "3b34dc4b4a369ddf453ce91ed3a66a5f484eba511dcbc75b3d7b2c2c9646a4be",
+   "lastmod": "2026-12-16"
   },
   "/product/apache-groovy": {
    "hash": "2025dc09d6b3812bfec2cee05d139e325dcdce897692b66adaade35844a23361",
@@ -338,20 +338,20 @@
    "lastmod": "2026-11-18"
   },
   "/product/apache-http-server": {
-   "hash": "2bdc69249a3f8e64272b742c9846b28976d0bb9e8df8eeeb42db471bc72445cf",
-   "lastmod": "2026-11-18"
+   "hash": "f3eddbcd18683cdc940ef9944874d3e5c87ea2736a8f83cf08a39ce6f8c1766b",
+   "lastmod": "2026-12-16"
   },
   "/product/apache-kafka": {
    "hash": "70fde5ead24b0b5d75784f64e19cc7e80d71e4cd00adacca1ab37a04911594a3",
    "lastmod": "2026-11-18"
   },
   "/product/apache-lucene": {
-   "hash": "b0cffee2bac85fe6cc6485d2475d2fe43f44f4f72d2b3e6f7e7d402671aedd23",
-   "lastmod": "2026-11-18"
+   "hash": "9df54dd82726182895eb0b3fe86a0c191f1bd1c4d977835d3a8f3693f4c3f512",
+   "lastmod": "2026-12-16"
   },
   "/product/apache-maven": {
-   "hash": "e89bd5221ad9413698545c69ee052e9f07f91d3f5ce3aaac85702d84f4057260",
-   "lastmod": "2026-11-24"
+   "hash": "872831ebb4c371dda219bf24202df2b17036ac25d13d2d678e94473e7a3865bd",
+   "lastmod": "2026-12-16"
   },
   "/product/apache-nifi": {
    "hash": "fc9858af91f7250b7ea315f1a4d287233bee7f98ecaff3093f35fb33b4ceb466",
@@ -362,8 +362,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/apache-spark": {
-   "hash": "c38b3a9aac6a42485d5954b25e72e8038b9e786a91d39979bed1fa07fe6dfc6c",
-   "lastmod": "2026-11-24"
+   "hash": "54f27cb76299fbf2a1362d80d496a85c417ce8ac8f606f7efe23b54afedab2f4",
+   "lastmod": "2026-12-16"
   },
   "/product/apache-struts": {
    "hash": "3e495f9222a031ce87fd1a0b716357f628b36f8e784fd36283453dcd52cc8a36",
@@ -374,8 +374,8 @@
    "lastmod": "2026-12-08"
   },
   "/product/api-platform": {
-   "hash": "ce8f84846396a0021c3bf61800ad53d709906d374006cd83b050eabb9fd53191",
-   "lastmod": "2026-12-08"
+   "hash": "0e8ef8c0addf41e9f04b295e74b4e2ca3e3f215e34dc1a69d8351af1eb6b5c07",
+   "lastmod": "2026-12-16"
   },
   "/product/apple-watch": {
    "hash": "fb4c954ddbb529833a9d8b7b7de8d8e17c68c6e9d7cd3412b4f39da164c8d9b5",
@@ -386,8 +386,8 @@
    "lastmod": "2026-12-08"
   },
   "/product/argo-cd": {
-   "hash": "2c654b1976c3a5054a276d2354b54dd8ea4168ca7b79dfef9404ab6929bc12c8",
-   "lastmod": "2026-12-08"
+   "hash": "9a724fceb80e76f82eb942d037609b582af64ad8afd05698eae0989ec648dd09",
+   "lastmod": "2026-12-16"
   },
   "/product/argo-workflows": {
    "hash": "80911663b2a6ba06282ec5bda311accecaa955f01b869124e0ad2f648b076b8a",
@@ -398,16 +398,16 @@
    "lastmod": "2026-12-08"
   },
   "/product/authentik": {
-   "hash": "4ff3ce08b117c5cd7e49d1cb02a5d69b69a4bae8f590dcd5db20835f8e910870",
-   "lastmod": "2026-12-01"
+   "hash": "52294e554b6be4b8c64a7841200674f88be96721a8860d91746adf5d189ed77c",
+   "lastmod": "2026-12-16"
   },
   "/product/aws-lambda": {
-   "hash": "32cbde3e228cca54de1d51279164a4b094f1ac9619cc6ba6d65cd0aaf12e27e2",
-   "lastmod": "2026-11-18"
+   "hash": "95cd2e246d36a8dc65f6aa6b1d72918045ab40e190eb48519acaa5150b38a494",
+   "lastmod": "2026-12-16"
   },
   "/product/azul-zulu": {
-   "hash": "651025b5a53702e407beff013702529db2e48f880edac25885fb8ecf376e166a",
-   "lastmod": "2026-11-18"
+   "hash": "3adacf85f6b44fd5103323d6d32430449f3a37fb933c8cae1105f23f86a87ede",
+   "lastmod": "2026-12-16"
   },
   "/product/azure-database-for-mysql": {
    "hash": "c95912758df211283a6a81c0a33a5b40a4791a2ebd05d55b2dd499c675718efc",
@@ -418,8 +418,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/azure-devops-server": {
-   "hash": "acf025ffda26ed0d0c3b7b5fcec8d81e6122725b3055a137a706105aec927d3b",
-   "lastmod": "2026-11-18"
+   "hash": "b5cf78e0523c59d04e8723120ed93627b4d573b3bc8b2d83f7e667c314705f13",
+   "lastmod": "2026-12-16"
   },
   "/product/azure-kubernetes-service": {
    "hash": "df2df670dfd2aea424f40c61b1d3a2d097db162c31c841025cffcc5dd8a176fc",
@@ -438,40 +438,40 @@
    "lastmod": "2026-11-24"
   },
   "/product/beats": {
-   "hash": "6b35b97643d6d968c01e7fbe40f677541c2ecffe67be450c6db009b113f492a7",
-   "lastmod": "2026-11-24"
+   "hash": "80c286197d2f1af1b31716d0a2da7aaf106d09f818a9cca49cf6bbeea2769099",
+   "lastmod": "2026-12-16"
   },
   "/product/behat": {
    "hash": "dec081b4dfc5dbccc66441fa4ff518bf3b526a6bcffe075fa18b0417e087678f",
    "lastmod": "2026-11-24"
   },
   "/product/bellsoft-liberica": {
-   "hash": "559cd9f95d5252b56b92a10491894a43e065b5bd3b17270b016b56fd50561b1c",
-   "lastmod": "2026-11-24"
+   "hash": "0b942d97ba0aa76fb0db2f09d95321eaf0d34de0b45c02e16f39bd4b27d3b3e0",
+   "lastmod": "2026-12-16"
   },
   "/product/big-ip": {
    "hash": "7a6561704eebf3d768af2c33944991830827b136ddd210dceccaf0c3e9574c12",
    "lastmod": "2026-11-18"
   },
   "/product/bigbluebutton": {
-   "hash": "ae4a3281035f35f496ba069048745b898ed2403760014796711eaaadd05bb1ac",
-   "lastmod": "2026-12-08"
+   "hash": "c0a56c6507731d5272c1b6445889ec033c3e2b39a804f35d78bea762f91859a6",
+   "lastmod": "2026-12-16"
   },
   "/product/bind-9": {
    "hash": "ab18106c58df5a9995a951bc563b265d0bfefd8f5c794a1bb6878efde7fb5d5d",
    "lastmod": "2026-11-24"
   },
   "/product/bitbucket": {
-   "hash": "9251615cb2ec98c7491cd46496420db212a9a24cf56aac5d173ae333e5c10fc7",
-   "lastmod": "2026-12-08"
+   "hash": "1d7e7756455b1cfb254f9d3c02ca74dda967d1980a95bfc9527e1bd50659791a",
+   "lastmod": "2026-12-16"
   },
   "/product/bitcoin-core": {
    "hash": "abf21aad72d2330d81f226c8b61c9cf96336ef0dffad0aa2bdfea503b0d11548",
    "lastmod": "2026-11-24"
   },
   "/product/blender": {
-   "hash": "eddd2a9df910d43501ffd498ef1cecac6fa9ae2f202a46419b17f0de70dfe432",
-   "lastmod": "2026-12-01"
+   "hash": "6d290e9a862e32b14a280587d6d26a1dd99fdb0396b940f96e7c3971113b6711",
+   "lastmod": "2026-12-16"
   },
   "/product/bootstrap": {
    "hash": "8347fa1a675ead3e1c7e4680fe7ae5771a036c586936c24bd82b2138a1d0ee5c",
@@ -510,8 +510,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/centreon": {
-   "hash": "41aa6893e3aff23df9089716b17d9f80add4c06109261b5870a0a082b72d2a01",
-   "lastmod": "2026-12-08"
+   "hash": "3cd5298b2cd7c608c266b04548aca9f05c1f999a0bc140dcd77fc9c842d2802b",
+   "lastmod": "2026-12-16"
   },
   "/product/ceph": {
    "hash": "50f8c87e1556a355e1a87a85a4111586c6121a3784b016e29bb0767a51d8de34",
@@ -526,8 +526,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/checkmk": {
-   "hash": "af3ebd10eb6d8b86b2cbf29f958382e8be8e5b12adcebfe89cc0e59f394a8167",
-   "lastmod": "2026-12-08"
+   "hash": "e3ad8376f58dd1170db83f51ed0e9b00f09d4f18185be4640e5f3de4a06da901",
+   "lastmod": "2026-12-16"
   },
   "/product/chef-infra-client": {
    "hash": "66bb09cb78dedc5a8f9aedd7e8aa441368cff84c610ad90ccd7a24095fc09baf",
@@ -550,8 +550,8 @@
    "lastmod": "2026-12-08"
   },
   "/product/chrome": {
-   "hash": "81b76dae99b37c811e73e6ce5d5cfc807792361e6c8f4225d175e92dca4d0659",
-   "lastmod": "2026-12-08"
+   "hash": "516d49952857e5af3ec7388727c8e546e0435f2d2298045f23cc68c93a326e1e",
+   "lastmod": "2026-12-16"
   },
   "/product/chromecast": {
    "hash": "66470f37b0bd0a67825b7e4cd380e508ac82a43d84ca0d0c5e7ae475560013d8",
@@ -570,8 +570,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/ckeditor": {
-   "hash": "867222aba52e2df2cc21e1c8c297cfa6e862514af42106fd79e3faa72281da1f",
-   "lastmod": "2026-12-01"
+   "hash": "b6d9ef8f9c1a4e571042609461406cc5683ecdf1dde8f1887eda939e96fc4c6a",
+   "lastmod": "2026-12-16"
   },
   "/product/clamav": {
    "hash": "3bcba7d492fd68da0eb63d52b11145d6441d29cef641c056a299f7276d25437f",
@@ -586,44 +586,44 @@
    "lastmod": "2026-11-18"
   },
   "/product/clickhouse": {
-   "hash": "41465c3bee5ec53b7f17b1311997a2d9390fc051124ee882e06cb9d38a75c7f0",
-   "lastmod": "2026-12-08"
+   "hash": "ce915f0f15c603162e81efd91a092d5fcf89a7cdd83c31f46fc0c1e5eaa958c2",
+   "lastmod": "2026-12-16"
   },
   "/product/cloud-sql-auth-proxy": {
    "hash": "552966f4eb1e506036b143ce94fed4eb76794f18db96b867ba486fc8bf1b0eb0",
    "lastmod": "2026-12-08"
   },
   "/product/cnspec": {
-   "hash": "994c689fd761a9c7ecaaf3619dc0aeaa556e2aefac295c96109013e030873bee",
-   "lastmod": "2026-12-08"
+   "hash": "282dc4ab9410d3015a5943371c8cf626dac279cfb0b95201037ff089ef9a11c8",
+   "lastmod": "2026-12-16"
   },
   "/product/cockroachdb": {
-   "hash": "2a64ada7e0b48ea0d376643ddaae062b1f26d50cf80f67e6aa0e72f3a2652e76",
-   "lastmod": "2026-12-08"
+   "hash": "49318d6901a406a7e6c88aef17564fc66a31354a6ead6ddb836504195aee51b8",
+   "lastmod": "2026-12-16"
   },
   "/product/coder": {
-   "hash": "77a4bbd8c24e1b24766cd12872f564b1fbfed19759773187dc970c4ad7651420",
-   "lastmod": "2026-12-01"
+   "hash": "8c24a5094511c1abe0f1d87c9dd89e1c402a706826365dcbc2b058e10baf61db",
+   "lastmod": "2026-12-16"
   },
   "/product/coldfusion": {
-   "hash": "3aa9d3eda7f68768124d10e7c678db6afbd16b19d4ef53289e8e4616e33d6f5e",
-   "lastmod": "2026-11-18"
+   "hash": "6b447a2803a6d89f7fa8d02146c2f01fa65c3a9b280160850263b2ac52d66207",
+   "lastmod": "2026-12-16"
   },
   "/product/commvault": {
    "hash": "4b236b557e179b401939087a2f6469fa5c2f65279c01d551313b806760a9fb12",
    "lastmod": "2026-11-18"
   },
   "/product/composer": {
-   "hash": "1ebd7b52bf407797368c26c591a1708af5a7c0378038b2ef3d14136db7b651a6",
-   "lastmod": "2026-12-01"
+   "hash": "11f580c363fdc7953a4fcc7b8babdc28bd98d0c91b6a6321f97f20f15dc7854d",
+   "lastmod": "2026-12-16"
   },
   "/product/concrete-cms": {
-   "hash": "3683bbb0aebc07a5418e24b16b110e59c0562b0d889bdf8fc408e4748ef1a58e",
-   "lastmod": "2026-11-18"
+   "hash": "3607d5d3b63c0550525a84533555ca5c7af48ed72eb6b16ac24ef03cfa669f64",
+   "lastmod": "2026-12-16"
   },
   "/product/confluence": {
-   "hash": "f0b097eb9c56e6acd85f7750a78dacbddca799319ed4ddf59b42865e3ec96302",
-   "lastmod": "2026-12-08"
+   "hash": "617aaaa094f790be1b443ed61b82d93f463c8879f64175494f2d5006c87b0308",
+   "lastmod": "2026-12-16"
   },
   "/product/consul": {
    "hash": "17d0626be15d020c85c7ab79f8e1865f2a99dc9640c142cb0f88d1cc21d8d68a",
@@ -634,8 +634,8 @@
    "lastmod": "2026-12-08"
   },
   "/product/contao": {
-   "hash": "25683c4bd3bc87e4c1b33b0ff3168905d3df6282323c17ad59e0fd3c01a23ec8",
-   "lastmod": "2026-12-08"
+   "hash": "cf15d098f7d97de4b610f498dc472ab8972e01c384325641a728802cf71d0110",
+   "lastmod": "2026-12-16"
   },
   "/product/contour": {
    "hash": "1066b3562c67656aa6e38bc9b1e13c610cc64affc45e000e5dec72e98b11f758",
@@ -650,16 +650,16 @@
    "lastmod": "2026-11-24"
   },
   "/product/cos": {
-   "hash": "6f4496d9c94a185319c086df084f64951174b361addc2c31c4a240451291b3fd",
-   "lastmod": "2026-12-01"
+   "hash": "c0f987c8f67ac20307985da155e1ba9cae6a7865da044c2746d295a83d36a01f",
+   "lastmod": "2026-12-16"
   },
   "/product/couchbase-server": {
-   "hash": "9391779e6e6a6c7d892a1288430d0cd2124746a28dbf0fa81a486b65c607d30d",
-   "lastmod": "2026-11-18"
+   "hash": "f33cabf179780d594ef6bf694a7660f8a5c7411c1b57d4579a1f022ada43c7c4",
+   "lastmod": "2026-12-16"
   },
   "/product/craft-cms": {
-   "hash": "330a167d5994b024059624d6644d4695df030714904bf0329fd7dd155d83f879",
-   "lastmod": "2026-12-08"
+   "hash": "591f341e10b2052be417b39677bb8e785fc52f3f6b70e5406f595a3f34f74f57",
+   "lastmod": "2026-12-16"
   },
   "/product/dapr": {
    "hash": "c622b137320fc468d2d445d7c44913e6fdb630a857823c5b1435fc8e73e2ae25",
@@ -678,16 +678,16 @@
    "lastmod": "2026-11-24"
   },
   "/product/deno": {
-   "hash": "8ec7d390813b049c4be87d4fe0bcbb0a9ae5ee880722ba4f88879f896a0f93f8",
-   "lastmod": "2026-11-18"
+   "hash": "8014146ec7a217d009afe583f0d12821db68a086502dae9a4aa526a968dc910d",
+   "lastmod": "2026-12-16"
   },
   "/product/dependency-track": {
-   "hash": "93c155b9dc4bc89b8f69fa1b6ddf1ed90c16a53a2b30dab881b398f66f029f53",
-   "lastmod": "2026-11-24"
+   "hash": "4d645ffa089bed339676985c035bad215d52efaf8b60e8adef9f516c07a7c23b",
+   "lastmod": "2026-12-16"
   },
   "/product/devuan": {
-   "hash": "f699ed4d28bb4582185dfeae1cdda17afab79af562cce48157b57fbf2f5d1412",
-   "lastmod": "2026-11-18"
+   "hash": "a272a9f955643edfc22a39d06e6ef8a3375261042cc736221a10b06fdb78a81d",
+   "lastmod": "2026-12-16"
   },
   "/product/discourse": {
    "hash": "0db0de244585c35b1f9cbd79ae59ba50e8a0cea33b8d56f2fe45def3162b2a76",
@@ -698,12 +698,12 @@
    "lastmod": "2026-12-08"
   },
   "/product/docker-engine": {
-   "hash": "b300147036b376e5e69387aa7b2ba2efeeab0367be49fd7c59087ae8add169c1",
-   "lastmod": "2026-12-08"
+   "hash": "e82e04100aea7150a7d2e9e35b3f1791eff34f4980a7b49bd4873d90788de6a9",
+   "lastmod": "2026-12-16"
   },
   "/product/dotnet": {
-   "hash": "c1fcb8ffb35f4d44511a6fc79d72cdf9ff3998cca78d8ad87ef96dfad987aac3",
-   "lastmod": "2026-11-18"
+   "hash": "971d0eff63c6f7347a1c1eed04359a60f2024af486c4f77ecc3427c7829c5d0d",
+   "lastmod": "2026-12-16"
   },
   "/product/dotnetfx": {
    "hash": "cec535ac85f347f6a87e46c05d55bd771bc3d7e3b5946e6ae6c8a1b541768261",
@@ -718,8 +718,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/drupal": {
-   "hash": "8b3191985f3310ab03e7c8cf05b15e0904ca5e73bc71d2605b357b4ee4095da2",
-   "lastmod": "2026-12-01"
+   "hash": "7bc5de2740f1f1801978bbc4747c968308b9d285db5189b49828ff8add88984b",
+   "lastmod": "2026-12-16"
   },
   "/product/drush": {
    "hash": "6a183ea4661f96aa96db477170b41d7244a84fa54ebc756bacbff6af10ec3d54",
@@ -734,36 +734,36 @@
    "lastmod": "2026-12-08"
   },
   "/product/eclipse-temurin": {
-   "hash": "d8019eb6043da56bed17763aa63822495edde11652ad81a3c3cc7d5afaef45e7",
-   "lastmod": "2026-12-01"
+   "hash": "21aa9358f460cbef76152ef61f73c45619cd31c2514c47a7be7dc4972b1f19de",
+   "lastmod": "2026-12-16"
   },
   "/product/elasticsearch": {
-   "hash": "5b14258cd282b7b385610018dc0d1acc12abcfa621620ce2a62ac069f7ae5c69",
-   "lastmod": "2026-11-24"
+   "hash": "c1cacafe5c8c4fc554778f5f064d344dc20501dc017280d7ad57a8d433ea48af",
+   "lastmod": "2026-12-16"
   },
   "/product/electron": {
-   "hash": "7c33cfdefcb2e3302cab7352cad775537cafd451245afe7c19eb4300d15c870e",
-   "lastmod": "2026-12-08"
+   "hash": "3cd57c8ce8d60a89bd8081cc79db0d6f897e6f943e55bee39b7e958b869f581c",
+   "lastmod": "2026-12-16"
   },
   "/product/elixir": {
    "hash": "d05cea8cdae838f6b732f271767295056bb8c1c0721938164028304ab92c6cf4",
    "lastmod": "2026-11-18"
   },
   "/product/emberjs": {
-   "hash": "be66a96f516c77b25a72d1dec79fcc504bd51b17bf1f393898a3a1742a0fcade",
-   "lastmod": "2026-12-08"
+   "hash": "0d1b8c1949ccf9fd1acb2982d6db73253233b204124bf2a92384ac6057d39950",
+   "lastmod": "2026-12-16"
   },
   "/product/envoy": {
    "hash": "79be2a68c282e8a098ea7b783a72e6877bf430f4200ce3afb2d8ea99c50ab94c",
    "lastmod": "2026-11-18"
   },
   "/product/erlang": {
-   "hash": "2b4d1a9f2dde139b456ff4ee1f09450ca8a04eaa7d0e3525789e144c05ec749d",
-   "lastmod": "2026-12-01"
+   "hash": "125a35aed541ffdd9d66063255af152bd0ea39458f6e0a56b43146e0f1272a7c",
+   "lastmod": "2026-12-16"
   },
   "/product/eslint": {
-   "hash": "5c68f02750d73feac13f75665b74205d9d426c2c1de155363d6246f4385fec96",
-   "lastmod": "2026-12-01"
+   "hash": "1f3d39e9599ec12871c1e1341f7d8d5c8d4c7645ebb22cd2d05dfa23777f3ba6",
+   "lastmod": "2026-12-16"
   },
   "/product/esxi": {
    "hash": "93508f0a04a82bea9900ab19c4886f98d7ec2533335d71fea5a3901f3df6eee1",
@@ -790,12 +790,12 @@
    "lastmod": "2026-11-18"
   },
   "/product/fairphone": {
-   "hash": "6041ebf9714c8d5120359ad7f225b1311db8903259f4d7c80ca06d686fbcdc89",
-   "lastmod": "2026-11-18"
+   "hash": "b60119ed68bf0c14e506789890d62905b001343362f522783af9a1e22800e9ab",
+   "lastmod": "2026-12-16"
   },
   "/product/fedora": {
-   "hash": "ad67bf012fc24965b189eb3dc23073b49c7631f92b2fb42fb9dea7afb20b812d",
-   "lastmod": "2026-12-01"
+   "hash": "658be8ecb51353d52198cd01c6a0de792ba8a83884458ce55a9f43c46e7caea1",
+   "lastmod": "2026-12-16"
   },
   "/product/ffmpeg": {
    "hash": "be46aeff96249084d1074e926223da089c299d9cc0f31a747f470704c4762e60",
@@ -806,16 +806,16 @@
    "lastmod": "2026-11-18"
   },
   "/product/firefox": {
-   "hash": "0ed682ea6c43ab02738660d8c0d832b921e2d74772200c30836a9f2f318b4f9f",
-   "lastmod": "2026-12-08"
+   "hash": "84aae4f38169608fbc8367c8d9b452a0d4e49e9bcfb19440541b10e32352a60c",
+   "lastmod": "2026-12-16"
   },
   "/product/fluent-bit": {
    "hash": "8bb971264df8de333fdfb617786ebffddcf2b969f1e08386a29f9e5663977db0",
    "lastmod": "2026-12-01"
   },
   "/product/flux": {
-   "hash": "933d40e143f17d1c039f47349f787beae3ffe7a2fe5ff4664c7508422fe9564b",
-   "lastmod": "2026-11-24"
+   "hash": "a93fcef8bfc36ebf3a90eeb0e2851d63fda6e630f2777e69c93c022a9c8edb67",
+   "lastmod": "2026-12-16"
   },
   "/product/font-awesome": {
    "hash": "4cebd88d92dae9eaff14af924f054c09f34e1f6625b3b6fc53c9a7d1b14980aa",
@@ -826,8 +826,8 @@
    "lastmod": "2026-12-01"
   },
   "/product/forgejo": {
-   "hash": "f5d5921f5de9ef4965728948b4d933d67f2f04c2faf57864fa0e0e9fc3fee979",
-   "lastmod": "2026-11-24"
+   "hash": "3b4452100e5185856fb37a49e0022c407bb1d560f4d48b447ffa3af3adbbac60",
+   "lastmod": "2026-12-16"
   },
   "/product/fortios": {
    "hash": "ca972c0f40580cf3d8d453fa2019b5931243a5fa9fd9b070b4837c05eb783883",
@@ -846,8 +846,8 @@
    "lastmod": "2026-12-08"
   },
   "/product/gatekeeper": {
-   "hash": "ad55f24ccc5d3b7cfbc946019700957231f16293d3430cbf8e4a08a0e90c150e",
-   "lastmod": "2026-11-18"
+   "hash": "66caa578f5bd542c6c0f7679d2bb8a4b3608a3cce056c0941218ecd20eeed988",
+   "lastmod": "2026-12-16"
   },
   "/product/geoserver": {
    "hash": "aab091658881cc5bc47d531dd763bc3ad9bce6a311dd8890ea469567a7430a48",
@@ -862,40 +862,40 @@
    "lastmod": "2026-12-08"
   },
   "/product/git": {
-   "hash": "35c962b5997dde497b8858fe989a8a735d4a9e6b80f973dce19c5b212575931a",
-   "lastmod": "2026-11-18"
+   "hash": "6bdffea947a9b6d7b2b260ba48c143bad058922e1fc165bf7619767bc9daa6e8",
+   "lastmod": "2026-12-16"
   },
   "/product/github-actions-runner-images": {
    "hash": "e65861da293327711a0cb5061f2cf48f1134829ddf21ba5a22169467a061281b",
    "lastmod": "2026-11-18"
   },
   "/product/gitlab": {
-   "hash": "254c057dbf0444d33bc64dbd0c34d9e453bbd8ff8dba0dc5bfde86595aa3b864",
-   "lastmod": "2026-12-01"
+   "hash": "c57f2618f9038ca3c5b2d143a8dee9870fcbd88cbf547406c1354d48892e5948",
+   "lastmod": "2026-12-16"
   },
   "/product/gitlab-runner": {
-   "hash": "a85c2e18dd794d882ecdae893d4a680a4832cbc8ee53156e9d0a672eeeb5aa9a",
-   "lastmod": "2026-12-08"
+   "hash": "9e9d04c1ff7e54de03bbd4a0182e02e238dfa1ea6ea87d3634eb3d5c48bfb305",
+   "lastmod": "2026-12-16"
   },
   "/product/gleam": {
    "hash": "d160370340983be4c55856a8913212a22541891deaa24ddd39ab4cb0e17d053e",
    "lastmod": "2026-11-18"
   },
   "/product/go": {
-   "hash": "5fcb97083be967afff58054ad22239d6e48020d04898c281708f94c39e43d374",
-   "lastmod": "2026-11-18"
+   "hash": "a1d2ad5508b8bc973f7cc443ba8bffe60bb8a814e586fda34d5218101616c75e",
+   "lastmod": "2026-12-16"
   },
   "/product/goaccess": {
-   "hash": "5af713f24d019fe17c9889750838aa2dd8306908158d0e019bb1f07c8dd9be4e",
-   "lastmod": "2026-12-08"
+   "hash": "ddf24bc02c0d547d2fb92722549c7a27275aa93ea66c01e36a2b56eb8caf619a",
+   "lastmod": "2026-12-16"
   },
   "/product/godot": {
-   "hash": "2a1581ea37f3c231e2d0e6dbdabbe33c3c3c4250c608635be73009a55653c561",
-   "lastmod": "2026-11-18"
+   "hash": "9e0f54feca2aa57bdff2590ddfd69786135f0c3d8306683293208a692ac8f102",
+   "lastmod": "2026-12-16"
   },
   "/product/google-kubernetes-engine": {
-   "hash": "7ec78c66f8b109c44bcce4e79df8bfa80a2b2b12d9c5f703d673f07074f43160",
-   "lastmod": "2026-12-08"
+   "hash": "e6837e48cbfdd0238401d0d5f451ec6f439008583842bab6546121f27bf47f64",
+   "lastmod": "2026-12-16"
   },
   "/product/google-nexus": {
    "hash": "3ea05fc19679c76246d397ad6920e438c09a7524762df5afc81c5d0e9660df75",
@@ -910,12 +910,12 @@
    "lastmod": "2026-12-01"
   },
   "/product/gradle": {
-   "hash": "a08eaf6c6f187de075c54c94932e9568b29d908259e631291236ce9c29c2c8e1",
-   "lastmod": "2026-12-01"
+   "hash": "2a4fd0db0670d324f80dbdc71941348ff77423e1331680d7a777ea12eedfaf2f",
+   "lastmod": "2026-12-16"
   },
   "/product/grafana": {
-   "hash": "1955264e54b16eef38879f78193434049a4eefabe25e0395d431a47fa5c3f628",
-   "lastmod": "2026-12-01"
+   "hash": "1ebadbe1f735cdf74082ec24c96447e020a010ac6952d0d0119a89a552e5c1c4",
+   "lastmod": "2026-12-16"
   },
   "/product/grafana-loki": {
    "hash": "730e5b3b46447e1822c9a0ae45ba69f4ce44be2262f104c4b5f954cbb43606d8",
@@ -930,8 +930,8 @@
    "lastmod": "2026-12-08"
   },
   "/product/greenlight": {
-   "hash": "354a417171f977941abdb2545a34c5c7b210562df1bc61eee602f02e454ae615",
-   "lastmod": "2026-12-08"
+   "hash": "3e9ebf68237bbb3f99aec9cee36bda594a07139330c1e24743375ff8729cc35f",
+   "lastmod": "2026-12-16"
   },
   "/product/grumphp": {
    "hash": "a83615f81c2a4c9760e874a733d3733d9a49520fdb78359aaa277b5c634f7924",
@@ -942,12 +942,12 @@
    "lastmod": "2026-11-18"
   },
   "/product/gstreamer": {
-   "hash": "be0165dcda2b1b4a31666343e8a1ad9c106d6694072d77c66eec47d8f840ebf5",
-   "lastmod": "2026-11-18"
+   "hash": "86377a7fd7958e4a00a3887d227b074c0b0bda2baf976e9fafac85a202a48110",
+   "lastmod": "2026-12-16"
   },
   "/product/guzzle": {
-   "hash": "0b2cbed97876b2e45933f0844de9238e9195158356442e782b6279a2d11eaa8f",
-   "lastmod": "2026-12-08"
+   "hash": "c49a73d2109d3a6f57d3f2e4f89b4ac9a83d622b37992ca226ff9b8904166eee",
+   "lastmod": "2026-12-16"
   },
   "/product/haproxy": {
    "hash": "ee2cfefdc2ff2f34ae9d6db98be17941c25627fec745314c26dd745742ad770b",
@@ -978,16 +978,16 @@
    "lastmod": "2026-11-18"
   },
   "/product/hibernate-orm": {
-   "hash": "87b918e090001711200ecaa24abb0697779dc8c65fbb0770bc43fcca3ed053b3",
-   "lastmod": "2026-11-24"
+   "hash": "eb0034e7caafdfd2392a7b2729dc89d9d09b173177eb0664722f38de944d7109",
+   "lastmod": "2026-12-16"
   },
   "/product/horizon": {
-   "hash": "3aa27397d8922c3e70e9f8bd24a04d91ce6a79fac4e88f6efdb8033d279747cb",
-   "lastmod": "2026-11-18"
+   "hash": "02e6a65ea67f8657f4308ea209905dea968061b4e96cd6a724dec1ae19e3ba2e",
+   "lastmod": "2026-12-16"
   },
   "/product/ibm-aix": {
-   "hash": "fb2f09dc580214def8f51c0f8935bccab6d591a52908c0dd035bdc5314147444",
-   "lastmod": "2026-12-01"
+   "hash": "bb0b707302df619169dec8ac2ed76e05135f68edf34f2fa0557837e00b54ee77",
+   "lastmod": "2026-12-16"
   },
   "/product/ibm-db2": {
    "hash": "a84b38ee3fc647a942b39ab51ea3a376b9c4d87b27db371cd0ad95bd65d30883",
@@ -1002,12 +1002,12 @@
    "lastmod": "2026-11-18"
   },
   "/product/ibm-semeru-runtime": {
-   "hash": "4959178ac18e4a6ef6172d23ce57345cee517bc219133ef36c26bad83a25b6c3",
-   "lastmod": "2026-11-24"
+   "hash": "e899669ba986f0f1c0eee7f6d7f018e23d6d96d56251d77de064fa0b9b740274",
+   "lastmod": "2026-12-16"
   },
   "/product/icinga": {
-   "hash": "b837607eb63123c6f0258fbff6bc752e86d852cec25942dd7b7c88291403f5db",
-   "lastmod": "2026-11-18"
+   "hash": "f7d21db0491e632d232ffe3cd7ca6114c573301ee4cc104f085d699afee5fd37",
+   "lastmod": "2026-12-16"
   },
   "/product/icinga-web": {
    "hash": "a1683943c4ef142259ceacb3b94c6582bc3f022ce48dc69dbf73c4cdf0630abe",
@@ -1018,20 +1018,20 @@
    "lastmod": "2026-11-18"
   },
   "/product/influxdb": {
-   "hash": "438cc780faf3b1870b9f3e5a0e25be17866698a33ed90bebd100d660ef86e899",
-   "lastmod": "2026-12-08"
+   "hash": "8990b35b4ca6d60c6f394ca55b2d7de97ac1aa73c1d9e89839b0f2e1eab1e49d",
+   "lastmod": "2026-12-16"
   },
   "/product/intel-processors": {
-   "hash": "2b6ce9e2871780fe7f26324f7e977f3b59a0963842e5417705ec9fb9239c327b",
-   "lastmod": "2026-11-18"
+   "hash": "fc366c8ccf8d12723782935b795ccf6d552f2c80b95d8550c28af587151fbc15",
+   "lastmod": "2026-12-16"
   },
   "/product/internet-explorer": {
    "hash": "c9226e1839ffb30caab31ccf0ef5d05c459a318ce3d5d1df713d935161bded5c",
    "lastmod": "2026-11-18"
   },
   "/product/ionic": {
-   "hash": "f5921eb80182771c1c31ab975f4247a25c75b7a0fc4c857c75493163d76cb8ae",
-   "lastmod": "2026-12-08"
+   "hash": "7ff05b7a0d84137c9df506272a155adbce946b15d1e2568737f603785bbba5e8",
+   "lastmod": "2026-12-16"
   },
   "/product/ios": {
    "hash": "e2c13998b9acaf850a6df0584dd8636b0238945314cce8bc10adb0ec7fb38220",
@@ -1042,8 +1042,8 @@
    "lastmod": "2026-11-24"
   },
   "/product/ipados": {
-   "hash": "c5b0b84987a4246307a4539f36b9a5fe91b44a1af33b1e7d4fe0dd7b124474d2",
-   "lastmod": "2026-11-18"
+   "hash": "725ef612a605039fdc347a1a3fb8a68d1a3adc86da37ca2755d3973472095f57",
+   "lastmod": "2026-12-16"
   },
   "/product/iphone": {
    "hash": "5929aff60ecc426a0eafdc1a21805eb1e3ee39d4dfb577690d199692f08fb84e",
@@ -1054,8 +1054,8 @@
    "lastmod": "2026-11-24"
   },
   "/product/istio": {
-   "hash": "0da6bea1515e4b71990313b5dfb61cf9183b9f260eaf2c19b15ef5ad40c9fa3a",
-   "lastmod": "2026-12-08"
+   "hash": "c3f06e067939a1d79574f1fa241ac2a84ab27860da99ea4d6b64ff71613e5e8d",
+   "lastmod": "2026-12-16"
   },
   "/product/jaeger": {
    "hash": "d04527c97112c2bd8f9dcfa95f392f9063db79a67a45d0ee62abe28c06b12a48",
@@ -1066,8 +1066,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/jenkins": {
-   "hash": "3faf8cea0d8575413ace8cdca1361c8e40b8509cd46b28a10c86b3f4f43787b7",
-   "lastmod": "2026-12-08"
+   "hash": "552ce3edcaae913804f659396189ce7ae000ae87bf2231ec5186d463f961083d",
+   "lastmod": "2026-12-16"
   },
   "/product/jfrog-xray": {
    "hash": "6ac3a1371986bd30394282343e1d02b3a2e8736a7a351b2f47352b0d4bc5b488",
@@ -1078,12 +1078,12 @@
    "lastmod": "2026-12-08"
   },
   "/product/jira-service-management": {
-   "hash": "833caf4e638b7fafbc1fdc23a5ad1a4f4a67586d8e97292a151d35a766796940",
-   "lastmod": "2026-12-08"
+   "hash": "41beb66d1edb4ef7bae5546241f76486271aaf52d28f68666ad6b3a64e8c8e8d",
+   "lastmod": "2026-12-16"
   },
   "/product/jira-software": {
-   "hash": "dab7df0e4a031ca61c1764a190aa4da8d26c7c687d91f68f9062e97ea9f3c77e",
-   "lastmod": "2026-12-08"
+   "hash": "628bca2c0f2cecdbc9d89aff2168883f2c12524fb0cb63460ca3cf7034d26b42",
+   "lastmod": "2026-12-16"
   },
   "/product/joomla": {
    "hash": "24a04aa581fc44662796b1f0a1a15174e77e7a7d861ac22a95db0f176bbf3325",
@@ -1106,16 +1106,16 @@
    "lastmod": "2026-12-08"
   },
   "/product/julia": {
-   "hash": "53edc5573d578a56c30b0d76ebfae8a713cb641795ad08c545eb287649b81fab",
-   "lastmod": "2026-11-24"
+   "hash": "3f3e3f96063c0ee2cc0fabfe5b0640b8ddb37bed68122f337b4dfea0bd756fcb",
+   "lastmod": "2026-12-16"
   },
   "/product/karpenter": {
    "hash": "c1b09a86307f8a1ebd33f15ae565700ebb91ef227f9685cfe93dcb7a572ff463",
    "lastmod": "2026-12-08"
   },
   "/product/kde-plasma": {
-   "hash": "f6f520791d059db7b859748f8f85d3ee3fa62f4f4f699d538d96f3f049f1a718",
-   "lastmod": "2026-12-08"
+   "hash": "d69bc8075fe7007040f099355c978da1a1fb0a3da0de9f0ae36f847ed9d19322",
+   "lastmod": "2026-12-16"
   },
   "/product/keda": {
    "hash": "ccc1ae0dfaa4aed08f518b409764e6060d174c3647eae9f7709dec4188195adb",
@@ -1126,24 +1126,24 @@
    "lastmod": "2026-11-18"
   },
   "/product/kiali": {
-   "hash": "9e3eb4965ddaa8aae71df13c4f0d7313c3cdacbf168bedb6846ae867ff294d10",
-   "lastmod": "2026-11-18"
+   "hash": "99356324b15da745d2aede839fdf43c844ab164bea2ddc6950e2b1478ba1596f",
+   "lastmod": "2026-12-16"
   },
   "/product/kibana": {
-   "hash": "d0fec9ddd065c448b3b19da366791f7c0cac6478768922c140bd710e8521aed4",
-   "lastmod": "2026-11-24"
+   "hash": "24672db3853932cb729b09e542683baa98e2689808731756ad3608144efe8925",
+   "lastmod": "2026-12-16"
   },
   "/product/kindle": {
    "hash": "29291abbd2b30e19d955e292c9a60cdd23de5050b34aade474b1d1c6dee5e423",
    "lastmod": "2026-11-18"
   },
   "/product/kirby": {
-   "hash": "5c08e0bcb9dcafdeb6fc996302f41a9ee85ac2c340d4476b918271afea368bf8",
-   "lastmod": "2026-12-08"
+   "hash": "9336a546270b77323bdcc373b54faf764a6a3ddd5ed5e63d97239f8ed1e3a998",
+   "lastmod": "2026-12-16"
   },
   "/product/knative": {
-   "hash": "e6ebddc56fd76cd70c059e3b145c398d63bef4d27411b68f255beb6d6073f683",
-   "lastmod": "2026-12-08"
+   "hash": "fbb2377879ddfec01e6ad1257ae0a457ac4c28453f4e30e616bee973b6c8e631",
+   "lastmod": "2026-12-16"
   },
   "/product/kong-gateway": {
    "hash": "ecb89bebc733d85ede7fc54e2e54ae4226f8a0e3fa14d9fb2dfaa4251d7dfb1f",
@@ -1154,8 +1154,8 @@
    "lastmod": "2026-12-08"
   },
   "/product/kubernetes": {
-   "hash": "a7d5fc0eba7c43399094324ab10bf3a9a7302597ce2c11d7cb23683a992452c5",
-   "lastmod": "2026-12-01"
+   "hash": "2da16ea632f3412156016070a73156a6c050b9df8fdcce197000afbb121e885b",
+   "lastmod": "2026-12-16"
   },
   "/product/kubernetes-csi-node-driver-registrar": {
    "hash": "83ea4121a683fd388617d430a2eb8d7be30cb91e5baac5221d5865ea6327eae7",
@@ -1166,20 +1166,20 @@
    "lastmod": "2026-11-18"
   },
   "/product/kuma": {
-   "hash": "bbb82bc4556daad3a7c7631cb46390559b613d6a93c15d4b166419ed388b5f17",
-   "lastmod": "2026-11-18"
+   "hash": "a6f547828993877da3d87f70e797e3ae2a1e29caa9f33b9b55711f9003171714",
+   "lastmod": "2026-12-16"
   },
   "/product/kyverno": {
    "hash": "da76665846eb9ade450974bb8460eb6890ec60fb2d41e18b399248e8c8be8d0c",
    "lastmod": "2026-12-08"
   },
   "/product/laravel": {
-   "hash": "4336d562da4330a4e295f1ea3897e4174b55ff2e3d7f80d5654f64b6e1f1dd68",
-   "lastmod": "2026-12-08"
+   "hash": "637feef1c072a2101563c303e842a096dfc315d0be95dc9f45786593219f304f",
+   "lastmod": "2026-12-16"
   },
   "/product/ldap-account-manager": {
-   "hash": "12f7b31299e0b62a31d2781d3f4090281e6964de7aaf8f38f239a17ee052a593",
-   "lastmod": "2026-11-18"
+   "hash": "edf462d6095e8c0ea18c524dc7551e0e58d54291789ae09f408a48141aec86a4",
+   "lastmod": "2026-12-16"
   },
   "/product/libreoffice": {
    "hash": "066929a71901061d2a0b63ad7e99c00ba6c4fd71d10dc30d01bb6641cdfeba03",
@@ -1190,32 +1190,32 @@
    "lastmod": "2026-11-18"
   },
   "/product/linux": {
-   "hash": "f71cc561281c44a46322b57241bda2762fede141a247db6059c99a5204d154e7",
-   "lastmod": "2026-12-08"
+   "hash": "07d58e6e36992206e85b730007582adaff0eacaeabc487d18d835de4f5f239db",
+   "lastmod": "2026-12-16"
   },
   "/product/linuxmint": {
    "hash": "1147e6361e60e31451b270c4ade3f951d2a82ff5b1bc599bdc9bd4173d12b256",
    "lastmod": "2026-11-18"
   },
   "/product/liquibase": {
-   "hash": "e306a349ea4d6ff61fa9e5f0d008ddf689c5c3a204f1ce8e36832c61ea274792",
-   "lastmod": "2026-11-18"
+   "hash": "17b1ca2403fed7d51e15903a969acf2972e8f6235ba2e882670dbeb8230363cf",
+   "lastmod": "2026-12-16"
   },
   "/product/liquibase-secure": {
    "hash": "8e6281624fc908f8b333af9fb07d765931127f68cc777ae02d14bd9e162dbfa3",
    "lastmod": "2026-12-01"
   },
   "/product/livewire": {
-   "hash": "feee9377e874d4157638c16549e8ef79278179d1a6e7bef3bfe0b86e9d68f782",
-   "lastmod": "2026-12-08"
+   "hash": "22402dc71ed619caeee25ac4b4fb54bc541ba5399916842fea255f62dca5fd65",
+   "lastmod": "2026-12-16"
   },
   "/product/log4j": {
    "hash": "277e78e767ab8abebc61146f3780777c274729766697d501cd296a82b12a93d9",
    "lastmod": "2026-11-18"
   },
   "/product/logstash": {
-   "hash": "4dd881ccc81decfd287558a254c8e631ca22f17b2c2869771c2fcabf34ef3f02",
-   "lastmod": "2026-11-24"
+   "hash": "38f93459d4b8c5e223e6c6fa85e42b05c382fee7f475ee9fddcbac7f2e3aeac7",
+   "lastmod": "2026-12-16"
   },
   "/product/longhorn": {
    "hash": "218f446dbc844a88f9f9705315584f7b64c8353a86f4dc6d551cefa53cb47e15",
@@ -1234,8 +1234,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/mageia": {
-   "hash": "32365b9ddb82a673d81a04b3bdd8314b012370fc4442facf24f02e4e97598d8d",
-   "lastmod": "2026-11-18"
+   "hash": "3110d7f0c4e3b3d12cbf84b8cd4c3cafd850b0d2103e06bcfdecd249dfaa6931",
+   "lastmod": "2026-12-16"
   },
   "/product/magento": {
    "hash": "929e8a998370ac0446ee9a282f93577c39bd0f486c0d8d1fb9b6cf23587da0d9",
@@ -1250,52 +1250,52 @@
    "lastmod": "2026-11-24"
   },
   "/product/mastodon": {
-   "hash": "a128e9934d5a43ae454da8414197dff902bad49de24bf89778260bae1da9df86",
-   "lastmod": "2026-12-08"
+   "hash": "595227c0b8153c5751d352354e816dc376c411709b672607958bac488137c10a",
+   "lastmod": "2026-12-16"
   },
   "/product/matomo": {
    "hash": "35f5bbfade767fdb33c669d900757828fd16dab34c456d6612194dcc46b034c2",
    "lastmod": "2026-12-01"
   },
   "/product/mattermost": {
-   "hash": "c054249b831133a68c33768ed82b375bba6b24911598a34bee20ae2d61b05e24",
-   "lastmod": "2026-12-08"
+   "hash": "8e2022a20fdc1804dc1a2fcc16b844d28f5d710d713816abfef24d6384a89415",
+   "lastmod": "2026-12-16"
   },
   "/product/mautic": {
-   "hash": "c503ef5da01669b041ed74aabd0d999762fe1389428ae216d43d9a9b8d472769",
-   "lastmod": "2026-12-08"
+   "hash": "a06d538b189e3a59a192f429244f4fb03657ef7672829c987886c4dd7afd2aa6",
+   "lastmod": "2026-12-16"
   },
   "/product/mediawiki": {
    "hash": "b7666d797853f42e9e0dec38577c3a5b3ed42b24d786bc9b752566ef722a4097",
    "lastmod": "2026-12-08"
   },
   "/product/meilisearch": {
-   "hash": "8756ea0ed5882a53c783507573aa49fe29aaccf5d4219dc67729bb39861bccda",
-   "lastmod": "2026-12-08"
+   "hash": "ca656a2cf95a59d66517309d03d7ef86877653218ecf871203b6075e2b99eb9e",
+   "lastmod": "2026-12-16"
   },
   "/product/memcached": {
-   "hash": "45a3928141576b4bb42a54ce772c9ae9476c0fa22af841e3905878d60be370f5",
-   "lastmod": "2026-12-01"
+   "hash": "4212a29936dc7df9c113edf3092b6d52039f83597e84a35831e23d3689f0c41f",
+   "lastmod": "2026-12-16"
   },
   "/product/metabase": {
-   "hash": "0e773dc5ed9053ce61439b90b119eb13b97b1cda5ce7b948b4d74dae5e765454",
-   "lastmod": "2026-12-08"
+   "hash": "befc8253c1f07afb57302e3b126ac61404ee5c4c67546886413323793a9b7e35",
+   "lastmod": "2026-12-16"
   },
   "/product/metallb": {
    "hash": "dd884ce84206d1b4544d19d65f03588bc331fe697bd8cdb5b16e2bcfa93544bd",
    "lastmod": "2026-11-18"
   },
   "/product/micronaut": {
-   "hash": "e8815a30665a2df755f8b303afd205fd5eb5d5e59eaf39e7581a8e1658611038",
-   "lastmod": "2026-12-08"
+   "hash": "e39219e53f96e8a96b529bbb971d72022b8f6cafb453e1c9e54517bd3683abea",
+   "lastmod": "2026-12-16"
   },
   "/product/microsoft-build-of-openjdk": {
    "hash": "41669b9609dbaa3ab3b315a75d83106ae04ecc8d9acb24753a7cb19a953d9d53",
    "lastmod": "2026-11-24"
   },
   "/product/mongodb": {
-   "hash": "93f366ec80c2d3529005d976a8a188a53089de2992de146a3e54acea7c428c6f",
-   "lastmod": "2026-11-18"
+   "hash": "e49e20b19bf777f9e233e101f1ebbe61da4782d42811bb9870a0ec33237d4090",
+   "lastmod": "2026-12-16"
   },
   "/product/moodle": {
    "hash": "40f7e6a8431a3de5cac9793ee7443ff59ae474b57e190d94a2e9f6cd1255931a",
@@ -1306,12 +1306,12 @@
    "lastmod": "2026-12-08"
   },
   "/product/msexchange": {
-   "hash": "18701c8a51ca8839b40f574ac8e0a023efcb091ac7984e8642566f30dc71e67b",
-   "lastmod": "2026-11-18"
+   "hash": "77f975313decd799936f31df607df7862ce7b85c562c56f456ebe9553c9fecdb",
+   "lastmod": "2026-12-16"
   },
   "/product/mssqlserver": {
-   "hash": "ec513cde5d073259ac626f0a53c011f0ca55b816949585e961502822eacb9fc0",
-   "lastmod": "2026-11-18"
+   "hash": "4e6586b014dfaeae32d05b1b9b67c988f7167f49bae9c0fe2910c710613c4448",
+   "lastmod": "2026-12-16"
   },
   "/product/mulesoft-runtime": {
    "hash": "a098001754605b60c3d0bfdbd2e67910897b2b4785b2950c7a6b9a923ee8875f",
@@ -1326,8 +1326,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/neo4j": {
-   "hash": "9b858a1eedb437dc9d8ccb88d766c60220ee9f85457a0af332844caceab99ab0",
-   "lastmod": "2026-11-24"
+   "hash": "efd6b6d4471f5c7746c13956f41a5ad80163f52aa90edfd9f1e9faaaf763bd46",
+   "lastmod": "2026-12-16"
   },
   "/product/neos": {
    "hash": "6374c0a25f05883762fd92da6ffb88599c397fbb97133bd380f0a5c6ee21102e",
@@ -1350,32 +1350,32 @@
    "lastmod": "2026-11-18"
   },
   "/product/nextcloud": {
-   "hash": "33d0462c9dc4d6679aeb38a21744a876c07550e1461ae363932aafca16726084",
-   "lastmod": "2026-11-18"
+   "hash": "7ed0d2a28fa070f9f4aa9a519f88a365af3a3cff2fee095b09b22ba03fdfd5af",
+   "lastmod": "2026-12-16"
   },
   "/product/nextjs": {
-   "hash": "c858ce9f6ef99d590d46a46d83ed91fb2464b61d7d050a1787fbbe0d0f41114f",
-   "lastmod": "2026-12-08"
+   "hash": "eb2f446f6191363c4182b0374b8dfef86c3c369f7e87c8c3ed4123c347e87fff",
+   "lastmod": "2026-12-16"
   },
   "/product/nexus": {
-   "hash": "aaf66da63495f2d680127469e0150d20030bd0aaa48abef441c5a2be4e81686f",
-   "lastmod": "2026-12-08"
+   "hash": "212fee33054212076851a2e5979ab05f616bb5db7dbef203eb2b0c123fa11807",
+   "lastmod": "2026-12-16"
   },
   "/product/nginx": {
-   "hash": "a57ca399e583495ccf97a7f666fe8a1d16866ee9aaf30b8a23d4966a9146126e",
-   "lastmod": "2026-11-24"
+   "hash": "c8d8f801ba2cd2fc37ff395864328f4e66ae9f1e0f8936e09f505dd090811df9",
+   "lastmod": "2026-12-16"
   },
   "/product/nix": {
-   "hash": "53fd97d4badbac666e4eccb78092a0e316eacceee0bfff4f4e1731f52cdacd37",
-   "lastmod": "2026-11-24"
+   "hash": "23f929ab2395b2cd7e19a65a381d9aa9ebcfd8f82eb643feac586a5eea957102",
+   "lastmod": "2026-12-16"
   },
   "/product/nixos": {
    "hash": "e4e95ec74fd4a0428e958c3d8800f5db0a0de7494d2fb31c5661ed10a723c935",
    "lastmod": "2026-11-18"
   },
   "/product/nodejs": {
-   "hash": "70583aa6b522a7db55f67f9d611d609be6842de8448724a515bb95fe1f58c078",
-   "lastmod": "2026-12-08"
+   "hash": "32aeb87e1ec0bce7489b4c9e3b4dec2f669493d13e6bead636a42458815b3ab2",
+   "lastmod": "2026-12-16"
   },
   "/product/nokia": {
    "hash": "ab531e8949254c9183b6be00cb217f1674b81a37b783ad6ccb41a9c9f16c386d",
@@ -1390,24 +1390,24 @@
    "lastmod": "2026-11-18"
   },
   "/product/numpy": {
-   "hash": "54e0ff75ddfc3ed03c10e3cb08cd7e8db2e6938b2f01bef1ea3bb76fafda76fb",
-   "lastmod": "2026-11-18"
+   "hash": "2f40d6f208339b3f6e201667f837857ef083dad66d66f46c6ec75a0677a19f11",
+   "lastmod": "2026-12-16"
   },
   "/product/nura": {
    "hash": "3b58ab4a76a5191b4c63d127214b410e3ce77833ebaa7dbcbc2ba4ac5a3ad153",
    "lastmod": "2026-11-18"
   },
   "/product/nutanix-aos": {
-   "hash": "a477db60f1158b6e6013b14596a168906036f8481a837738181af09fcc40a2e1",
-   "lastmod": "2026-12-08"
+   "hash": "6d039e1bed6385343124cf9ecc1dfc63fdd79091105d104cf0dcfed04302e98b",
+   "lastmod": "2026-12-16"
   },
   "/product/nutanix-files": {
-   "hash": "348f5e3c1be24b64ffd081b5120dd62f2a7330c161ce2f3aef7e5d18d902c428",
-   "lastmod": "2026-12-01"
+   "hash": "f691246a8a38585ed9c6ffe424eff0267119f1bf132d0b064147d504701d440b",
+   "lastmod": "2026-12-16"
   },
   "/product/nutanix-prism": {
-   "hash": "0d86d4b415ac2aa39dc08f4f80e55daa826f23c4ac8e92173320590f890ca6c3",
-   "lastmod": "2026-11-18"
+   "hash": "e235427886c74b3bc326c53bb2790bd2623bd04ad619178282c19cd6069db2c0",
+   "lastmod": "2026-12-16"
   },
   "/product/nuxt": {
    "hash": "a221495f29b7b26693fdc0d088b26793baf62e0bdc68f53cf3388e2fc059e373",
@@ -1422,8 +1422,8 @@
    "lastmod": "2026-11-24"
   },
   "/product/nvm": {
-   "hash": "fdab8df242ef18339f4b89f35fb88707bcd14cb881e29b965117cee8e67b9b93",
-   "lastmod": "2026-11-24"
+   "hash": "c987217b5c0a088d1fddb9cc17f4487dee4adb3840418de0581af6381f227b72",
+   "lastmod": "2026-12-16"
   },
   "/product/office": {
    "hash": "096c2446104dc6ee8aeb9ced6c31b7d14f6414d5d0b42b813dac3d5b4ccf42bc",
@@ -1438,8 +1438,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/openai-api-models": {
-   "hash": "b5f1d3ee88f08e5df9c80356b5f49f626e5fa25fde173868f9457149c15a22c3",
-   "lastmod": "2026-12-08"
+   "hash": "dca2f43c70adfac88b7862714d954d0b7554f224990785349ee8a95a933cc0d0",
+   "lastmod": "2026-12-16"
   },
   "/product/openbao": {
    "hash": "b4d8d993c8555b396d565f8d5df61dd48497258c0c8b43302ec2aabc26403c85",
@@ -1450,8 +1450,8 @@
    "lastmod": "2026-11-24"
   },
   "/product/openjdk-builds-from-oracle": {
-   "hash": "f31e005e3038bef60a75d7a2a320ff011cf5392a784781a1d4f4ed191d987301",
-   "lastmod": "2026-11-18"
+   "hash": "166613a083872f3b97f3c5bfd55681cecf298a85ce571bb30cd5e6de3683a9d1",
+   "lastmod": "2026-12-16"
   },
   "/product/opensearch": {
    "hash": "0b42c2d9e0b502b60b709c4fe11e3906a65ef4740994529bd68f3ca34686cb7c",
@@ -1462,8 +1462,8 @@
    "lastmod": "2026-12-08"
   },
   "/product/opensuse": {
-   "hash": "394c21a01229a5234247ca212d43d4564d3286a958ba31f62474301a81fd4696",
-   "lastmod": "2026-11-18"
+   "hash": "0875c5bb0d942700d377f87fea97ff296d511dbce191e66aec81e0390d258387",
+   "lastmod": "2026-12-16"
   },
   "/product/opentofu": {
    "hash": "52247e42610793422c2cb2780b1fbc62040a91f6d55215fd101064717b94f81f",
@@ -1474,16 +1474,16 @@
    "lastmod": "2026-12-08"
   },
   "/product/openwrt": {
-   "hash": "a671d559754a0f86b949eef2323b4f5219834d3495e18ba7263293332a735032",
-   "lastmod": "2026-11-18"
+   "hash": "a8ef00f5eed5e134bdcea8e82c1ba73a461c5d7653375128f3fd31f796f34bb8",
+   "lastmod": "2026-12-16"
   },
   "/product/openzfs": {
    "hash": "d00c4ec03557ddb764c20b5a7808420b453b32955591be744f252df65f535197",
    "lastmod": "2026-12-08"
   },
   "/product/opnsense": {
-   "hash": "150f72b7212fe6d39fa425dd1708bc3515915b4e99536feb96ea8e7956b6c976",
-   "lastmod": "2026-12-01"
+   "hash": "3d5d1fc32fc5245d4ee0966b36b7edde2954950e42ea2a4fa1ac97acb7d1e12a",
+   "lastmod": "2026-12-16"
   },
   "/product/oracle-apex": {
    "hash": "0325f0c5739bfc96587d0ace2237606060db1435f3019275fcf0773fbb92be70",
@@ -1510,8 +1510,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/otobo": {
-   "hash": "e2520773993bc84d64f4f02bde90dfd869b8d85d8ad89d47b54cab40822450b8",
-   "lastmod": "2026-11-18"
+   "hash": "bb4109afeb1c0a1bb1eff741e9bd15de8db5b1544fdbe17b200403d66aae93e3",
+   "lastmod": "2026-12-16"
   },
   "/product/ovirt": {
    "hash": "77765de3fcb8dc5a390658c0bc6409cc0a8abfdff51f5eb1f957578c279ef781",
@@ -1522,8 +1522,8 @@
    "lastmod": "2026-11-24"
   },
   "/product/panos": {
-   "hash": "8c5085a86686ddbd1d73791b10a0985f3516e3354cccb207367e202c67e7075a",
-   "lastmod": "2026-12-01"
+   "hash": "8279a5bd465e6417ca5017901d3892a79d646c0e50c33811b03b70a7516b8440",
+   "lastmod": "2026-12-16"
   },
   "/product/pci-dss": {
    "hash": "5d82dafa373c7d600473e1d5e49f9aa7f7cfa866b8ca4819cb82a890d088e1d2",
@@ -1534,12 +1534,12 @@
    "lastmod": "2026-11-18"
   },
   "/product/pgadmin": {
-   "hash": "7f5256e16606aede0706714f39445bffb4d1ba86836fae78616038d99d329816",
-   "lastmod": "2026-11-18"
+   "hash": "199c3c437a0e3666714069d95e8ef8cc2645944144b9dad7630f018166710999",
+   "lastmod": "2026-12-16"
   },
   "/product/phoenix-framework": {
-   "hash": "6770ee8880bf1209a9f78a01100199b09a059074ca023a36d044bd7b9464d0dd",
-   "lastmod": "2026-11-24"
+   "hash": "a5ada1f71c7ae3467441992375fd7a9f6e4dfade78b79c0a32d28f764c249eef",
+   "lastmod": "2026-12-16"
   },
   "/product/photon": {
    "hash": "60d5c622de6f2fd33a77bc99aa06a88ad581f8e0b16659e9f538f2ec9f62eb3f",
@@ -1570,16 +1570,16 @@
    "lastmod": "2026-11-18"
   },
   "/product/plesk": {
-   "hash": "7b066f22c677d605fc4ed269015c2d84c9fd14029d749e09f0420546bdd2a145",
-   "lastmod": "2026-12-08"
+   "hash": "472c448b7907edb7c5abcc040f28a5fd23229138e2b804a66bbed03f9306760e",
+   "lastmod": "2026-12-16"
   },
   "/product/plone": {
    "hash": "cb2005fdd48f81a6d1a7a64c7ddbc24da4607a4ba144fe20f2c5eb1d4f0ffddd",
    "lastmod": "2026-11-18"
   },
   "/product/pnpm": {
-   "hash": "9428f2c3c7d6687799bf831f233ed36d97f4f24cc86546b185a16ba0dd401909",
-   "lastmod": "2026-12-08"
+   "hash": "a12b097a30ff3d2e4ac1df0440d11cbedb8cbbb196700895574421422a64f1c6",
+   "lastmod": "2026-12-16"
   },
   "/product/podman": {
    "hash": "fc2d82a95d2ebe97a821adcc228afd94fb11a75e2552b8579bc8bc8b9f5b3125",
@@ -1602,8 +1602,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/powershell": {
-   "hash": "a79fe255d6e845cbb745b0d22758062e2b2c01ac479762a2e2e42e4332d7608e",
-   "lastmod": "2026-11-18"
+   "hash": "ad3938ab2a50605a78a60ff99c40f42d6093d31ca93b51707c87394e07ce3b1b",
+   "lastmod": "2026-12-16"
   },
   "/product/privatebin": {
    "hash": "22c5d24d3c407ea241736eb5d05985aae65430e255907482530b1b3afdfe1ca3",
@@ -1614,8 +1614,8 @@
    "lastmod": "2026-11-24"
   },
   "/product/prometheus": {
-   "hash": "cb6f5d30ee68addcfe77fc4568d11553460014c5b97d19c8eea9e3b48c94b38c",
-   "lastmod": "2026-12-08"
+   "hash": "8396f4067e6eae5f8afc091fc651c81a8802ab56634eaef9c47c9d17ef5554bd",
+   "lastmod": "2026-12-16"
   },
   "/product/protractor": {
    "hash": "2468bc0fbd5939ac199974b3ad917fd555f30fa98df445f9256d9ad909ebfb92",
@@ -1642,16 +1642,16 @@
    "lastmod": "2026-11-18"
   },
   "/product/python": {
-   "hash": "5ee4063fbb7e20231b687cccb43b7584609908c9afdb5afba1e436b707699408",
-   "lastmod": "2026-11-18"
+   "hash": "e6fa16d3eba7766cc2a1d804cf3220134d0f0eb84380a5a20a8e180c4b3f9734",
+   "lastmod": "2026-12-16"
   },
   "/product/qt": {
    "hash": "22f4f27f35f529216f2c7045c9dd35dd41a0b2b908baf4725474d622dc769658",
    "lastmod": "2026-11-24"
   },
   "/product/quarkus-framework": {
-   "hash": "36a04d96496a59b249a4cb23331258d3ea1469e12c755705fe6fd3521c884b20",
-   "lastmod": "2026-12-08"
+   "hash": "f57ff472e72c136e6dfb87bba8b49e164b5751880831a5318bd8631b0b32ab6a",
+   "lastmod": "2026-12-16"
   },
   "/product/quasar": {
    "hash": "34ed99398f8daac74e3a8cd3dc126b5843f9b9de6dd48629e93f03b8501f25ae",
@@ -1666,8 +1666,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/rancher": {
-   "hash": "e00bbc6926dcf717b8dd66706d08362c85770c119d02dd58d6ce31ef2bc38c5c",
-   "lastmod": "2026-12-01"
+   "hash": "bdb9501578e515252cdf22cf39da44c684b1395e71faab4c6d774a8697128ae7",
+   "lastmod": "2026-12-16"
   },
   "/product/raspberry-pi": {
    "hash": "eada73d9a7681bbe485993950314f8da0c7d4042c2da9aa3fc619f371b21facb",
@@ -1678,16 +1678,16 @@
    "lastmod": "2026-11-18"
   },
   "/product/react-native": {
-   "hash": "1fbc84cff01719efa30b7c961cc2627520d8318a45ffd5e2bd88b22480e1c685",
-   "lastmod": "2026-11-18"
+   "hash": "4a19c275da4e923d642e83f251048133a6b09ebf84d7a574f4224a57257278b9",
+   "lastmod": "2026-12-16"
   },
   "/product/red-hat-ansible-automation-platform": {
    "hash": "da407f9fc54b97fb7e1024f444896f79718c1f9bbe3a71902816563b986febf5",
    "lastmod": "2026-11-18"
   },
   "/product/red-hat-openshift": {
-   "hash": "361c3fdbd9945b08758e9cbf9f292ed033c0d6f58ecdf13f699c1326738a45e3",
-   "lastmod": "2026-12-08"
+   "hash": "0797681ddf9ce0d136b46ad8eb6bc2e85daae41781ad3008d3909825989db2fe",
+   "lastmod": "2026-12-16"
   },
   "/product/redhat-build-of-openjdk": {
    "hash": "97f58d64bbde3196274432ab7f7ca08c59d34314b913782589f1481433d4df27",
@@ -1702,16 +1702,16 @@
    "lastmod": "2026-12-01"
   },
   "/product/redis": {
-   "hash": "928946cbaf1bad362baf946ad8e23f1520b0bd6b88feec1224311126fb942b42",
-   "lastmod": "2026-12-08"
+   "hash": "32aafd8d94d92df60e6ada54c2c38afc0221b8dc07aa3651836cd7369fc82a29",
+   "lastmod": "2026-12-16"
   },
   "/product/redmine": {
    "hash": "a621a09036a37c937f5931a5158dfdee874634f6b3d24534a77b9c4d3781ce9f",
    "lastmod": "2026-12-08"
   },
   "/product/renovate": {
-   "hash": "ed963e9fc9f7009e50b66ee6f2500a40d7ada779d6f327107e2920b2d03bd6bf",
-   "lastmod": "2026-12-08"
+   "hash": "e9c8ccf795968a9b3d6e03df291039d66bac61d309eaccfd48041c56674e29c5",
+   "lastmod": "2026-12-16"
   },
   "/product/rhel": {
    "hash": "fb6217ed10d3dc1e88e3aaa27d79801624d2bcf96949c690d0a00b9c4b7931b8",
@@ -1742,16 +1742,16 @@
    "lastmod": "2026-12-01"
   },
   "/product/routeros": {
-   "hash": "c6748d2f6bdf35f1e64bde758054e963bb8477250a7fd77fd10aeb6eba5124a2",
-   "lastmod": "2026-11-24"
+   "hash": "6b4f1254e97e665a1deaa4bc5015b1f52c2f846dfb2d3fad94d4241d4d961363",
+   "lastmod": "2026-12-16"
   },
   "/product/rtpengine": {
-   "hash": "0731bd255f6dcac1bead3ae8295f8762c5a34fa615e1fe0211aad13340897da4",
-   "lastmod": "2026-12-01"
+   "hash": "dd9d1fd7d49b8c487f4e873de8803db73bc790d9ef114c10c19cbb243b2a5e86",
+   "lastmod": "2026-12-16"
   },
   "/product/ruby": {
-   "hash": "5ffd60f37797db7109d9a8060a759768329e2271ab68e55b0f3df92f49cc9ca9",
-   "lastmod": "2026-11-24"
+   "hash": "c02a5aa12db480b3be519ceff9175645c001fe9b984a0905b68c4ed85fe61a8f",
+   "lastmod": "2026-12-16"
   },
   "/product/rust": {
    "hash": "f239a1f81e2199fddf35c9f12d108329bc19820278f6b042fe23affa74e76606",
@@ -1762,20 +1762,20 @@
    "lastmod": "2026-12-08"
   },
   "/product/samba": {
-   "hash": "0cc0b24bba6657cf06c5c99ff3ee943115cae99734eb12a62c2818e477f4d1cd",
-   "lastmod": "2026-12-08"
+   "hash": "237c4edfcf9f957dcf4bc5004734c6986828e5ae09f668935eee541564e93cfd",
+   "lastmod": "2026-12-16"
   },
   "/product/samsung-galaxy-tab": {
-   "hash": "00039cd35dbf0c0acb559c23710c0e9313393618ba0a90f5b8ea89175a5258c1",
-   "lastmod": "2026-11-18"
+   "hash": "8634a52347d7d57c8c3c38f025b1f3e70f454fdc8734deb0dc04c33f7c6a45d5",
+   "lastmod": "2026-12-16"
   },
   "/product/samsung-galaxy-watch": {
    "hash": "021bae4b34d6b70dced3d4113328251603fe35936648157298fa982e85c3b3c5",
    "lastmod": "2026-11-18"
   },
   "/product/samsung-mobile": {
-   "hash": "c38addf793ae5fb6349c02faac6691d4e6f0481e964c684a1a316ec26df787ad",
-   "lastmod": "2026-12-08"
+   "hash": "8079746b16393afd720d679439647916dd8c4840dab9482619dbd30dc553dfdf",
+   "lastmod": "2026-12-16"
   },
   "/product/sapmachine": {
    "hash": "260599a73a0987bac89e540e224f60277544cd306a302219b25b4d9efcf7c5af",
@@ -1786,12 +1786,12 @@
    "lastmod": "2026-11-18"
   },
   "/product/sharepoint": {
-   "hash": "4943bbde2651ffe6487a6ccab29b7e6f8efbba850496d74d771425f94ad2e25f",
-   "lastmod": "2026-11-18"
+   "hash": "fef830422f47e007d285c3744469379c70c3e27100cffecb0be12f737ab54bf1",
+   "lastmod": "2026-12-16"
   },
   "/product/shopware": {
-   "hash": "6117f7c53983610ffaa5c92b45e941f434c30cd4a7a1713e6e64ee047961cd60",
-   "lastmod": "2026-12-08"
+   "hash": "0c5e1897fced5644ade9d988ca094eebdd4a3602ae095fc3593bdd3280d99f48",
+   "lastmod": "2026-12-16"
   },
   "/product/silverstripe": {
    "hash": "04b6a73ba311ea30ef2d050909a6b3b35d846c40857f30f2083a5e5ad0567c96",
@@ -1806,8 +1806,8 @@
    "lastmod": "2026-11-24"
   },
   "/product/sns-firmware": {
-   "hash": "68e96ac623b07585d5086f6cef5719dfacadb7f276241539cbbf1321d104a501",
-   "lastmod": "2026-11-18"
+   "hash": "9858172fe562cac2e36e6511d98b2f632cd99699c11f7937fe20d0051c7fd11c",
+   "lastmod": "2026-12-16"
   },
   "/product/sns-hardware": {
    "hash": "7b148bc319a78f27a923fb0343efc4b903db18d769f3b80842d2f34d5c4e1f9d",
@@ -1834,12 +1834,12 @@
    "lastmod": "2026-11-18"
   },
   "/product/sourcegraph": {
-   "hash": "fea4f83a7156a520731e1fc3cc397bd45c78df40eed0958287faaa21368dbe7a",
-   "lastmod": "2026-11-24"
+   "hash": "27d933d9348bf95089a607a04af5a2b0c19051550370e022677f11cbb415a473",
+   "lastmod": "2026-12-16"
   },
   "/product/splunk": {
-   "hash": "10768d3065c2037ee86c1d43b21e8d210f881c398f3cc6be27874ff499a5b5db",
-   "lastmod": "2026-12-08"
+   "hash": "02eca7f3fb033918bafc904fbf54bc9c9d63710590bcfdcb857c736a04785c55",
+   "lastmod": "2026-12-16"
   },
   "/product/spring-boot": {
    "hash": "49959924ac846b9270271667d5c71de23d63c07bdee4dd57a20eb325bb6b1737",
@@ -1858,28 +1858,28 @@
    "lastmod": "2026-12-01"
   },
   "/product/sqlite": {
-   "hash": "b755360db1e5a6f8c5fec77802686008971316e098f72eac8174fab44b387a0a",
-   "lastmod": "2026-11-18"
+   "hash": "d24bbee3bc9b2c9a41234a071731a1eb88397fd88790ad686d45617e12cbd020",
+   "lastmod": "2026-12-16"
   },
   "/product/squid": {
    "hash": "9c75302dbe9898e8ee738545cc922eeaa6f1e869c005e91037461ad7f409bed7",
    "lastmod": "2026-11-18"
   },
   "/product/statamic": {
-   "hash": "758ec507be3b919d5216afe7b67350a66ab27317fb86da50f40103efa177f195",
-   "lastmod": "2026-12-08"
+   "hash": "38a41a943482f9661c7018d30223066469e0ffd667d416fb65c98ec3365f08c8",
+   "lastmod": "2026-12-16"
   },
   "/product/steamos": {
    "hash": "28ec3cda634877eee520cf9db5c53f7caa4037bd148b5998e7f597bc9b5f383c",
    "lastmod": "2026-11-18"
   },
   "/product/strapi": {
-   "hash": "1d2ca68c6f1a30e155e7156a26d78f5affe84dc745be2f24280517897f321f6a",
-   "lastmod": "2026-12-08"
+   "hash": "3e258629157b389ab3153f405ee4c1043d49f4c3c74c03a7abd73957d5dfb3f2",
+   "lastmod": "2026-12-16"
   },
   "/product/surface": {
-   "hash": "0a58465faf0c30988a0c35137b5ed8c08b37709b11cfc98f407d44c0201b4f24",
-   "lastmod": "2026-11-18"
+   "hash": "0d4a9d9cf1838cf3b8e676db62edbefd5f43ba9ef02adb9690ad60c4f46eec4d",
+   "lastmod": "2026-12-16"
   },
   "/product/suse-linux-micro": {
    "hash": "59e1dea74796250d4b9f6a1fb9efe5209f65eeb63d6b76f1b7863edd6e55e371",
@@ -1890,20 +1890,20 @@
    "lastmod": "2026-11-24"
   },
   "/product/svelte": {
-   "hash": "0bc08a0f4d19071576f72584bdd6f93943f02be5616eddacdb5dd2579ba71e03",
-   "lastmod": "2026-12-08"
+   "hash": "05e2e2883d2d9884358c6134758e38b4dd9c989dc45721c43f404e5a6f0aedb5",
+   "lastmod": "2026-12-16"
   },
   "/product/sylius": {
-   "hash": "7a24f962e8a4794321ca5c1dff6426dbb6f05d073c08388d61980ccac8e1bd5d",
-   "lastmod": "2026-12-08"
+   "hash": "c89327d63db0bfa44b400980a0995015a9a55ea2f04c41cf6a6112b24b386d8e",
+   "lastmod": "2026-12-16"
   },
   "/product/symfony": {
-   "hash": "5af55d9098048c45beb52a57fcf5bcbec8dafd5af48e6a8c1003813658dc9947",
-   "lastmod": "2026-12-01"
+   "hash": "58f1aa7355b4a65bb6d351f683fa7c0a59a82a94a0e3173717ec82fcfee9d4cd",
+   "lastmod": "2026-12-16"
   },
   "/product/tails": {
-   "hash": "cf6eb8e378b96fd93f1d1573786d5e94f58a63b9ab02865822e32a26ddefa1a7",
-   "lastmod": "2026-12-01"
+   "hash": "86dae3f34d5025a6e0d55c8f7973f138cb698a53c1b2addb6e86c271d633c7b2",
+   "lastmod": "2026-12-16"
   },
   "/product/tailwind-css": {
    "hash": "239bfff6652b3a099f747669e859182ef60c41f3583f3f4b643a9b52b6856f1b",
@@ -1914,16 +1914,16 @@
    "lastmod": "2026-12-01"
   },
   "/product/tarteaucitron": {
-   "hash": "c5501af163b6481c4c8b8d10876afb4758ee537589dbe1db4e30775d38eb56da",
-   "lastmod": "2026-12-01"
+   "hash": "cc534da3596a9756d3602407fcff956ad025e76dd5d2a1b0a00fc0b4f7b76c9b",
+   "lastmod": "2026-12-16"
   },
   "/product/telegraf": {
    "hash": "726369e29222b8044dc8fbd113c51588d489fac866efaaa092cb174bb7575763",
    "lastmod": "2026-11-24"
   },
   "/product/teleport": {
-   "hash": "1fdd76a15493ba2496b22487823bbef3bffc0fc733a84cfb55098e1baef71e26",
-   "lastmod": "2026-12-08"
+   "hash": "41667a6abca4cb7739812e63f324cc41464e0f4932e5f42b525047a11e899323",
+   "lastmod": "2026-12-16"
   },
   "/product/terraform": {
    "hash": "5d4abcaab6e293b079bceba067f3244063099807c4b4fc6574a6910fe4f2997b",
@@ -1942,12 +1942,12 @@
    "lastmod": "2026-12-08"
   },
   "/product/traefik": {
-   "hash": "89ab46a2d0cdd43594cf9351713a11b0b3e0251479f7457ff69f4513a3add5aa",
-   "lastmod": "2026-12-08"
+   "hash": "28cefb7ea67416da7b6218ba1c4e6f7d641074c66c6525111d2dac5fc944d3bf",
+   "lastmod": "2026-12-16"
   },
   "/product/truenas": {
-   "hash": "23be0f6a397b3c43c1b61883699c567928297caac9114f163fe147a46193e2a3",
-   "lastmod": "2026-11-18"
+   "hash": "e538484465d7fcd192f5fe07bb740820d78a9e478a9791947c7ece6312b3c0b6",
+   "lastmod": "2026-12-16"
   },
   "/product/tvos": {
    "hash": "cb96831d65a1b41469c55a4d0ba4ddca447e25de5e110ef004cb93dae5e2c37c",
@@ -1958,28 +1958,28 @@
    "lastmod": "2026-12-01"
   },
   "/product/typo3": {
-   "hash": "ce0f51f62fcc1a9faad6f54a3bbeaaf9968672d5b1fedcac522f58d3c04f52ba",
-   "lastmod": "2026-12-08"
+   "hash": "3b0917826b380ff03d38cd789f29bc54237f5fcb974e888e3a2a0442c23c3a06",
+   "lastmod": "2026-12-16"
   },
   "/product/ubuntu": {
-   "hash": "a1db501efc076810743f421088750c1c8674e959bd0cdd6140cf79608ce2fe46",
-   "lastmod": "2026-12-01"
+   "hash": "9e70533d2f521850f2c3428fa1ec090fde305d53d71f91dd9942bf3a43430f9d",
+   "lastmod": "2026-12-16"
   },
   "/product/umbraco": {
-   "hash": "e4db8b210efe80e892c108ea66511947cc139ee5dfbe9b4bb9b562d2fa462d8d",
-   "lastmod": "2026-11-18"
+   "hash": "a0cc75fcf20142ad1321a1bccdefb32f0d6a8dc34e8f4c97c455e17aac720a93",
+   "lastmod": "2026-12-16"
   },
   "/product/unity": {
-   "hash": "b37f552efc75bde744586b159b4c41a6d30655621e8f4ae072930d7486ede523",
-   "lastmod": "2026-12-08"
+   "hash": "ba04a5c2143df3b7f1e57bab2ab538acf39454e8d2d9e6b04e3c87d73328cd7b",
+   "lastmod": "2026-12-16"
   },
   "/product/unrealircd": {
    "hash": "da12d3903e80cd7254542ac0c9fe227e82776777e5deb69ae2c35ddef31f8f7c",
    "lastmod": "2026-12-01"
   },
   "/product/valkey": {
-   "hash": "839051a3ef5b9827aaf60c64ec1883bf52a8b279ba808a2a7c47d563c7705cda",
-   "lastmod": "2026-12-01"
+   "hash": "4d213e463bdb8065e7018d41d39274317d59eb0225bae59300e5016e3c49fc2b",
+   "lastmod": "2026-12-16"
   },
   "/product/varnish": {
    "hash": "2105ffd8d317158f6cf67534a9d8c1d72298b057de2d34583bfe1d98ec6706cf",
@@ -2002,8 +2002,8 @@
    "lastmod": "2026-12-08"
   },
   "/product/vinyl-cache": {
-   "hash": "9e91a67112dd61ec5a544bbf1b0a41808efac37ecba139840060a69dc3fe2ef3",
-   "lastmod": "2026-12-01"
+   "hash": "8b912263d4a0631de9dd9c53c439c4fdf25b97d93f1d805cbf70c2c9a7f4daac",
+   "lastmod": "2026-12-16"
   },
   "/product/virtualbox": {
    "hash": "bb05730a59942f0caf1b4455444b2c30760cce6f7633914ad55866dbbd67b67f",
@@ -2014,12 +2014,12 @@
    "lastmod": "2026-11-18"
   },
   "/product/visual-cobol": {
-   "hash": "bcde4b864564d2882180eb511fe1f2f4cad6c1279bc52ff7bb798d36e9baf5e1",
-   "lastmod": "2026-11-18"
+   "hash": "bcab80f13c43b949e976176bec1ea0aa4cb5c5bd9704a91f36e55e26e5acdab4",
+   "lastmod": "2026-12-16"
   },
   "/product/visual-studio": {
-   "hash": "9d9e8756c98520e7838225ebe2978a4d417bf2185566a20b773e09006ec8589d",
-   "lastmod": "2026-11-18"
+   "hash": "c94e8ba751a25b423623961b29d5f02c29450cb7e62d45051acb17eeb138fa92",
+   "lastmod": "2026-12-16"
   },
   "/product/vitess": {
    "hash": "f69c8ae130e02a9e0ccf549f8cbc796c6c6614a5027276f78bee516ebb49baad",
@@ -2030,8 +2030,8 @@
    "lastmod": "2026-12-01"
   },
   "/product/vmware-harbor-registry": {
-   "hash": "e477d02f111a5e4a8114ab3a136b3c6f99e6674b25cc3fee3b76cc69b0f0d1a9",
-   "lastmod": "2026-11-18"
+   "hash": "d71148d262a5eecfc8a511b579c69f2818dec62747d50509e4dc23284bd3e953",
+   "lastmod": "2026-12-16"
   },
   "/product/vmware-srm": {
    "hash": "3d028dad4aa79b9130ca15d5c2f56a8252b254ab1db8868af5aa157cacdfa2a5",
@@ -2042,12 +2042,12 @@
    "lastmod": "2026-12-08"
   },
   "/product/vuetify": {
-   "hash": "a0ea24c5abc0681e8e38ecabe9aa4a787fd030a8c6f5e820161d5bfb05aa1464",
-   "lastmod": "2026-12-08"
+   "hash": "efad42c08e0c095e2ad6d0da394dcfcc8ed8a62b037b82b7b01c5a8d2d113667",
+   "lastmod": "2026-12-16"
   },
   "/product/wagtail": {
-   "hash": "1d15660e9bcef447087e3052a53964afd5a20738d6ed37ebc2d1165366a89958",
-   "lastmod": "2026-11-18"
+   "hash": "6bc33ff43b034ba42a6e8052ca4f56cb58cb2e238a73dbd0e08d8a5ab0586b2d",
+   "lastmod": "2026-12-16"
   },
   "/product/watchos": {
    "hash": "57b702925b4e5c7238a979275d16b806315ce2ae5ead53aee4f335c9adf2313f",
@@ -2058,8 +2058,8 @@
    "lastmod": "2026-11-18"
   },
   "/product/weechat": {
-   "hash": "44b4e6f8167496e40013a375ad6a640005d3eb7b411bfe2e7b758a8b4841eb85",
-   "lastmod": "2026-12-01"
+   "hash": "7c89feb6759da9ad0f68f0f991c0bca08a7ed1fc189b23c6c90881dc3ea8f0b7",
+   "lastmod": "2026-12-16"
   },
   "/product/windows": {
    "hash": "d448016c2ed77de2eae675ffffa649d952ea0893a23e7508a628c3a3ef84c4f0",
@@ -2090,8 +2090,8 @@
    "lastmod": "2026-12-08"
   },
   "/product/wordpress": {
-   "hash": "e54a56ce2f43d650d1aff44c429d5036c7f1026d40edc38a3d84bb2a2da67a14",
-   "lastmod": "2026-11-24"
+   "hash": "fc34e6d8a160c48d41d365d6dcaac95811d5eed7547d17d2cd68df9d06442f37",
+   "lastmod": "2026-12-16"
   },
   "/product/xcp-ng": {
    "hash": "a5aa7570ec3e8c5a8fe5a51eebcee6ea5d173e8df30d3c7b12fa4b387652760b",
@@ -2102,12 +2102,12 @@
    "lastmod": "2026-11-24"
   },
   "/product/yocto": {
-   "hash": "fe725aa8ae6138d6d4bbd2830eaead5964c913da56a8868dc242ad20c49578c6",
-   "lastmod": "2026-12-08"
+   "hash": "5151096d20c26c8e6810ab15a2f6bab22527b298b9fc5200a5f3c8f38321fe35",
+   "lastmod": "2026-12-16"
   },
   "/product/youtrack": {
-   "hash": "6e3abf8270d1e1bbf65c7a09bfebb4038e1b465da486aca057456ba4f66e0811",
-   "lastmod": "2026-12-08"
+   "hash": "3caba273b6ce65897e26e60d565bf04e12ca763e7254c972699f9c2e733bb3a4",
+   "lastmod": "2026-12-16"
   },
   "/product/zabbix": {
    "hash": "24aa415853a868e6d8464dac07ea8571a37fadab9cf4720a7aba9e1bc57ff018",
@@ -2122,8 +2122,8 @@
    "lastmod": "2026-12-08"
   },
   "/product/zookeeper": {
-   "hash": "fa91cf9e99d014a4b69f0252af6f12f91dfdb2c3288df27af931c6f88c1f8d1f",
-   "lastmod": "2026-11-18"
+   "hash": "5eeccd74345cd108f2f95af8c0fcd863c025acf5bacd8f576fa61eba376ab21a",
+   "lastmod": "2026-12-16"
   }
  }
 }
